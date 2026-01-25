@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Taras Photos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #1d1c19;
+        --muted: #6a6258;
+        --paper: #f6f2eb;
+        --accent: #c55a2b;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Fraunces", "Times New Roman", serif;
+        background: radial-gradient(circle at top, #fef7ef, var(--paper));
+        color: var(--ink);
+      }
+
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 24px 48px;
+      }
+
+      header a {
+        color: var(--ink);
+        text-decoration: none;
+        font-weight: 600;
+        letter-spacing: 0.02em;
+      }
+
+      nav a {
+        margin-left: 18px;
+        text-transform: uppercase;
+        font-size: 0.85rem;
+      }
+
+      main {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 0 48px 64px;
+      }
+
+      .hero {
+        border-top: 1px solid rgba(0, 0, 0, 0.08);
+        padding-top: 40px;
+        display: grid;
+        gap: 24px;
+      }
+
+      .profile {
+        display: grid;
+        gap: 16px;
+        align-items: center;
+        grid-template-columns: minmax(0, 160px) 1fr;
+        background: rgba(255, 255, 255, 0.85);
+        padding: 18px 22px;
+        border-radius: 24px;
+        box-shadow: 0 12px 30px rgba(29, 28, 25, 0.08);
+      }
+
+      .profile img {
+        width: 140px;
+        height: 140px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 3px solid rgba(197, 90, 43, 0.25);
+      }
+
+      .profile-text {
+        font-size: 1.05rem;
+        line-height: 1.6;
+        color: var(--muted);
+        white-space: pre-wrap;
+      }
+
+      .latest {
+        display: grid;
+        gap: 16px;
+        padding: 20px 22px;
+        border-radius: 24px;
+        background: rgba(255, 255, 255, 0.85);
+        box-shadow: 0 12px 30px rgba(29, 28, 25, 0.08);
+      }
+
+      .latest h2 {
+        margin: 0;
+      }
+
+      .latest-meta {
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+
+      .latest-collage {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+      }
+
+      .latest-collage img {
+        width: 100%;
+        height: 140px;
+        object-fit: cover;
+        border-radius: 16px;
+      }
+
+      .latest-link {
+        color: var(--accent);
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      .hero h1 {
+        font-size: clamp(2.4rem, 3vw, 3.2rem);
+        margin: 0;
+      }
+
+      .hero p {
+        font-size: 1.1rem;
+        line-height: 1.6;
+        color: var(--muted);
+      }
+
+      .cta {
+        display: inline-block;
+        padding: 12px 22px;
+        border-radius: 999px;
+        background: var(--accent);
+        color: #fff;
+        font-weight: 600;
+        text-decoration: none;
+      }
+
+      .developer-credit {
+        position: fixed;
+        right: 18px;
+        bottom: 18px;
+        font-size: 0.75rem;
+        color: var(--muted);
+        text-decoration: none;
+        background: rgba(255, 255, 255, 0.85);
+        padding: 6px 12px;
+        border-radius: 999px;
+        box-shadow: 0 8px 18px rgba(29, 28, 25, 0.12);
+      }
+
+      .developer-credit:hover {
+        color: var(--accent);
+      }
+
+      @media (max-width: 720px) {
+        header {
+          flex-direction: column;
+          gap: 12px;
+          padding: 18px 24px;
+        }
+
+        main {
+          padding: 0 24px 48px;
+        }
+
+        .profile {
+          grid-template-columns: 1fr;
+          text-align: center;
+        }
+
+        .profile img {
+          margin: 0 auto;
+        }
+
+        .latest-collage {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .latest-collage img {
+          height: 120px;
+        }
+
+        .developer-credit {
+          right: 12px;
+          bottom: 12px;
+          font-size: 0.7rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a href="index.html">Taras Photos</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="posts.html">Posts</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <h1>Stories from the road, one album at a time.</h1>
+        <p>
+          This is a calm corner of the web for sharing travel memories and
+          favorite moments. Browse the latest albums and follow along.
+        </p>
+        <div class="profile">
+          <img src="profile.jpg" alt="Profile portrait" />
+          <p id="intro-text" class="profile-text">
+            Loading intro text...
+          </p>
+        </div>
+        <div id="latest" class="latest">
+          <p class="latest-meta">Loading latest album...</p>
+        </div>
+        <a class="cta" href="posts.html">View Albums</a>
+      </section>
+    </main>
+    <a
+      class="developer-credit"
+      href="https://me9hanics.github.io/"
+      aria-label="Developed by Mihaly Hanics"
+    >
+      Developed by Mihaly Hanics
+    </a>
+    <script>
+      const introEl = document.getElementById("intro-text");
+      const latestEl = document.getElementById("latest");
+      fetch("intro.txt", { cache: "no-store" })
+        .then((response) => {
+          if (!response.ok) {
+            throw new Error("Failed to load intro");
+          }
+          return response.text();
+        })
+        .then((text) => {
+          introEl.textContent = text.trim();
+        })
+        .catch(() => {
+          introEl.textContent = "Add your intro text in webpage-taras/intro.txt.";
+        });
+
+      fetch("data.json", { cache: "no-store" })
+        .then((response) => {
+          if (!response.ok) {
+            throw new Error("Failed to load data");
+          }
+          return response.json();
+        })
+        .then((albums) => {
+          if (!Array.isArray(albums) || albums.length === 0) {
+            latestEl.innerHTML =
+              "<p class=\"latest-meta\">No albums yet.</p>";
+            return;
+          }
+          const sorted = [...albums].sort((a, b) => {
+            const left = a.updated_at || "";
+            const right = b.updated_at || "";
+            return right.localeCompare(left);
+          });
+          const album = sorted[0];
+          const title = album.title || "Latest album";
+          const breadcrumb = Array.isArray(album.breadcrumb)
+            ? album.breadcrumb.join(" / ")
+            : "";
+          const description = (album.description_html || "").slice(0, 160);
+          const images = Array.isArray(album.images)
+            ? album.images.slice(0, 3)
+            : [];
+          const collage = images
+            .map((image) => `<img src="${image.url}" alt="" loading="lazy" />`)
+            .join("");
+          latestEl.innerHTML = `
+            <h2>Latest album</h2>
+            <div class="latest-meta">${breadcrumb}</div>
+            <div class="latest-meta">${album.date || ""}</div>
+            <p>${description || "No description yet."}</p>
+            <div class="latest-collage">${collage}</div>
+            <a class="latest-link" href="posts.html?album=${encodeURIComponent(
+              album.id
+            )}">Open album</a>
+          `;
+        })
+        .catch(() => {
+          latestEl.innerHTML =
+            "<p class=\"latest-meta\">Unable to load latest album.</p>";
+        });
+    </script>
+  </body>
+</html>
