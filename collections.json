@@ -1,0 +1,1194 @@
+{
+  "collections": [
+    {
+      "bilingual_complete": true,
+      "comments": [
+        {
+          "id": "comment-1797602403",
+          "text": "По центру колажа Гоген кокетує є Євою на вході в свою персональну виставку в Будапешті, початок грудня 2026. Справа - постер виставки, зліва - обложка ілюстрованого альбому.",
+          "timestamp": 1797602403
+        },
+        {
+          "id": "comment-1797602501",
+          "text": "Хронологія життя Гогена, представлена на виставці.",
+          "timestamp": 1797602501
+        }
+      ],
+      "content": {
+        "commentary": {
+          "en": "A first look at the Gauguin retrospective in Budapest, pairing the curator's framing of the show with a close selection of works on display."
+        },
+        "source": {
+          "language": "uk",
+          "text": "Практично всі основні експонати масштабної виставки в Будапешті (Szépművészeti Múzeum - Museum of Fin Arts), присвяченої творчості Поля Гогена та його оточення і послідовників. Музей заявляє за 150 експонатів (з них - 80 творів власне самого Гогена), у т.ч. 32 артоб'єкти з власності самого будапештського музею, а інші - з 40-а світових музеїв та зібрань. Правда, власне картин Гогена на виставці біля 50, а інші 30 - його графічні твори, ескізи, принти, а також малі скульптурні форми і дизайнерські речі,  і виставка не дотягує за масштабами до ряду ювілейних експозицій творів митця у 2024 р., коли святкували 175-річчя з дня народження Гогена (напр., в австралійській Канберрі на виставці \"Gauguin’s World: Tōna Iho, Tōna Ao\" було експоновано понад 130 полотен тільки самого Гогена).\n\nВсе ж, виставка \"Bonjour Monsieur Gauguin. The Circles of Post-Impressionists and Symbolists\" (30 October 2026 - 28 February 2027) - сама масштабна експозиція творів Гогена в Угорщині за всі часи. Тому їй можна пробачити деяку еклектичність і намагання збільшити кількість експонатів за рахунок творів інших митців, які фактично мали до теми виставки досить опосередковане відношення.\n\nПерша підбірка з виставки включає твори самого Гогена."
+        },
+        "translations": {
+          "en": "Almost all the main exhibits of the large-scale exhibition in Budapest (Sz?pm?v?szeti M?zeum - Museum of Fine Arts) devoted to the work of Paul Gauguin and his circle and followers. The museum claims 150 exhibits (80 of them works by Gauguin himself), including 32 art objects from the Budapest museum's own collection and others from 40 museums and collections worldwide. Actually, there are around 50 of Gauguin's own paintings at the exhibition, and the other 30 are his graphic works, sketches, prints, as well as small sculptures and design objects, and the exhibition does not match the scale of a number of anniversary expositions of the artist's works in 2024, when Gauguin's 175th birthday was celebrated (for example, in Canberra, Australia the exhibition \"Gauguin's World: T?na Iho, T?na Ao\" displayed more than 130 canvases by Gauguin alone).\n\nNevertheless, the exhibition \"Bonjour Monsieur Gauguin. The Circles of Post-Impressionists and Symbolists\" (30 October 2026 - 28 February 2027) is the largest exposition of Gauguin's works ever held in Hungary. So it can be forgiven some eclecticism and the attempt to increase the number of exhibits with works by other artists that were in fact only loosely related to the exhibition's theme.\n\nThe first selection from the exhibition includes works by Gauguin himself."
+        }
+      },
+      "date": "2026-12-21",
+      "id": "album-189daecbeac6",
+      "media": [
+        {
+          "alt": "Paul Gauguin (1848-1903) - Les Alyscamps (A Les Alyscamps nekropolisz  Arles-ban) (oil on canvas, 91,5x72,5 cm, 1888).  Musée d'Orsay, Paris.\n\nIn October 1888, Gauguin arrived in Arles where his friend Vincent Van Gogh had invited him to come and work. The two artists had been writing to each other for several months, recording progress on their attempts to produce a non-naturalist landscape.\n\nThis painting with its flaming autumnal colours is probably one of the first canvases Gauguin made in Arles. It shows the Roman necropolis in Arles which was consecrated in the 3rd century by Saint Trophime, the first bishop of Arles, as a burial ground for Christians. In the 19th century nothing remained of the site but the avenues of cypresses and a few empty sarcophagi, which gave it a profoundly melancholic air.\n\nGauguin excluded historical references almost entirely, leaving only the domed tower and part of the building of the Romanesque church of St Honorat built on the site, in the background. No sarcophagi are in sight, only the fields, woods and a canal along which three people are walking, two women dressed as Arlesiennes and a man. Gauguin, who did not find the Arlesiennes particularly attractive, ironically dubbed his painting Landscape or Three Graces with the Temple of Venus when he sent it his art dealer, Vincent's brother, Theo Van Gogh.\n\nWith its juxtaposed masses and hatching, this painting is characteristic of Gauguin's Synthetism. The brushstrokes, copied from Cézanne, allowed him to transcribe the motif without imitating the real world. The highly saturated hues are also a subjective and decorative interpretation of the landscape. This serene view of Les Alyscamps contrasts with the tormented contemporary compositions that Van Gogh painted of the place.",
+          "height": 850,
+          "sha256": "4d7f3c3178f555bfa0526e171e5c64a1ddfd0efd567bcd674cf6c4ea1694cb9e",
+          "url": "collection-media/album-189daecbeac6/000-4d7f3c3178f5.jpg",
+          "width": 676
+        },
+        {
+          "alt": "Paul Gauguin (1848-1903) - Bonjour Monsieur Gauguin  (oil on canvas on panel, 74.9x54.8 cm, 1889). Hammer Museum, Los Angeles.",
+          "height": 920,
+          "sha256": "3667a5eef4932f0768f3ecb930a883ec7cf66a09c096a82c9c008ea5e3975abe",
+          "url": "collection-media/album-189daecbeac6/001-3667a5eef493.jpg",
+          "width": 659
+        },
+        {
+          "alt": "На фото - Будапештський музей образотворчих мистецтв з рекламою виставки Гогена, початок грудня 2026. \n\nТекст з сайту музею:\n\"The Paul Gauguin exhibition is Hungary’s first large-scale exhibition on the master and represents an outstanding international undertaking; we are indebted, first and foremost, to the nearly forty public and private collections around the world that have loaned their masterpieces to make this exhibition possible. The exhibition presents Gauguin’s art not only chronologically, following the evolution of his style, but also through his intellectual and conceptual development. It retraces the search for creativity that led the art of late nineteenth-century France towards the foundations of modernity.\n \nParticular emphasis is placed on Gauguin’s network of relationships: an analysis of his friendships and creative ties with artists (Camille Pissarro, Claude Monet, Paul Cezanne, Vincent van Gogh, Émile Bernard, Paul Sérusier, Jens Ferdinand Willumsen, József Rippl-Rónai), literary figures (Stéphane Mallarmé, August Strindberg), and art critics.\"\n\nОсновна інформація про виставку.\nДати проведення - з 30 жовтня 2026 року до 28 лютого 2027 року. \nМісце: Музей образотворчих мистецтв у Будапешті (Szépművészeti Múzeum). Тут відкрилася масштабна виставка «Bonjour Monsieur Gauguin. Круги постімпресіоністів і символістів», присвячена Гогену, його попередникам і сучасникам — імпресіоністам, постімпресіоністам та символістам.\nЕкспозиція: Близько 150 творів мистецтва, включаючи 80 робіт самого Поля Гогена (у тому числі 32 картини з власної колекції музею та роботи з 40 світових музеїв та зібрань). \nЩо представлено: Еволюція стилю художника (періоди перебування у Бретані (Понт-Авен), на Мартініці, на Таїті), а також роботи його сучасників, друзів і послідовників - Каміля Пісарро, Клода Моне, Поля Сезанна, Вінсента ван Гога, Гюстава Курбе та ін. Виставка розділена на 15 основних та 9 додаткових тематичних розділів.",
+          "height": 600,
+          "sha256": "94022c7c827ffb42758a5f3a6003d357be5724e72c2f2b3d1ff6e19cba1c680c",
+          "url": "collection-media/album-189daecbeac6/002-94022c7c827f.jpg",
+          "width": 940
+        },
+        {
+          "alt": "Paul Gauguin (1848-1903) - Young Wrestlers (Birkózó gyerekek) (oil on canvas, 93x73 cm, 1888). Louvre Abu Dhabi.",
+          "height": 747,
+          "sha256": "0ee984d3f7bd52ee62af08f0cbfbcb5dd39a1dd1f9a6d85ffc9ba83e4d2de50a",
+          "url": "collection-media/album-189daecbeac6/003-0ee984d3f7bd.jpg",
+          "width": 570
+        },
+        {
+          "alt": "Paul Gauguin (1848-1903) - Landscape with a Pig and a Horse (Landscape, La Dominique) (oil on canvas, 75×65 cm, 1903). Atheneum, Helsinki.",
+          "height": 960,
+          "sha256": "803a0d8590717749dce8b5c4b2af92ae7cc000332ee7aa769934e8e5f04de75a",
+          "url": "collection-media/album-189daecbeac6/004-803a0d859071.jpg",
+          "width": 813
+        },
+        {
+          "alt": "Paul Gauguin (1848-1903) - Landscape in Tahiti (Tahiti tájkép) (Mahana Maà II) (oil on cancas, 54,5x31 см, 1892). Atheneum, Helsinki, Finland.",
+          "height": 1473,
+          "sha256": "2b4a20532b0a5c5f05fd9d53cd78278bfc2eb6080314689b50d86b7c7e576072",
+          "url": "collection-media/album-189daecbeac6/005-2b4a20532b0a.jpg",
+          "width": 843
+        },
+        {
+          "alt": "Paul Gauguin (1848-1903) - Portrait of a Young Woman Vaïte (Jeanne) Goupil (oil on canvas, 75x65 cm, 1896). Ordrupgaard Museum, Denmark.",
+          "height": 960,
+          "sha256": "e1c993f222e5fd4c6060bf232fd5452028fa3cb1929349002fef716a5e159e8b",
+          "url": "collection-media/album-189daecbeac6/006-e1c993f222e5.jpg",
+          "width": 833
+        },
+        {
+          "alt": "Paul Gauguin (1848-1903) - Woman in Front of a Still Life by Cezanne (oil on canvas, 65.3×54.9 cm, ca. 1890). Art Institute of Chicago.\n\nThe seated woman here remains unidentified, but the still-life painting dominating the background is well known: Paul Cezanne’s Still Life with Fruit Dish (1879–80; Museum of Modern Art, New York). Gauguin’s version is nearly the same scale as the original. In certain aspects of the composition, Gauguin emulated Cezanne’s style, like the way he flattened the picture plane so that the woman appears to tip forward out of her chair.\n\nBefore becoming an artist, Gauguin was an art collector. Cezanne’s Still Life - one of five or six works by the artist in Gauguin’s collection - was a touchstone in his artistic education. It is possible that Cezanne referred to this work when he accused Gauguin of stealing his style, which he called his “petite sensation.”",
+          "height": 960,
+          "sha256": "ff99c31a97a6ebe1f572829b7d67b16f2121debf25e592a535b72f8423697043",
+          "url": "collection-media/album-189daecbeac6/007-ff99c31a97a6.jpg",
+          "width": 813
+        },
+        {
+          "alt": "Paul Gauguin (1848-1903) - The Black Pigs (Les pourceaux noirs) (oil on canvas, 92,5×72,2 cm, 1891). Museum of Fine Arts, Budapest.",
+          "height": 1050,
+          "sha256": "d320e64abecb7e3bc6b304d3fafe2d438a6d8fae275d25fe3a614f81365e1723",
+          "url": "collection-media/album-189daecbeac6/008-d320e64abecb.jpg",
+          "width": 843
+        },
+        {
+          "alt": "Paul Gauguin (1848-1903) - Mr. Loulou (Louis Le Ray) (oil on canvas, 55.2×46.3 cm, 1890). The Barnes Foundation, Philadelphia.\n\nBeginning in 1886 Gauguin frequently painted in Le Pouldu, a small town in the Brittany region of France, attracted by what he perceived to be a landscape and a way of life untouched by modernization. The sitter of this portrait, Louis Le Ray, was the son of local couple who were friends of the artist. The thick lines defining the contours of the figure, chair, and flowers have been called \"cloisonnism\" for their formal affinity to medieval and Byzantine enamelwork.",
+          "height": 960,
+          "sha256": "6b3b92c24545d3b684b6fb8d3a4c9b2ae4c535dae1148909187f0d2efb357350",
+          "url": "collection-media/album-189daecbeac6/009-6b3b92c24545.jpg",
+          "width": 803
+        },
+        {
+          "alt": "Paul Gauguin (1848-1903) - Where are you going (Haere oe i hia) (I) (oil on canvas, 96x69 см, 1892). Staatsgalerie Stuttgart.",
+          "height": 1178,
+          "sha256": "759f7f1deeb983aec943b25addbc72673ef22563d3ffc21fa175f84c90fb8192",
+          "url": "collection-media/album-189daecbeac6/010-759f7f1deeb9.jpg",
+          "width": 843
+        },
+        {
+          "alt": "Paul Gauguin (1848-1903) - Faa Iheihe (Tahiti pastoral) (oil on canvas, 54x69 cm, 1898). Tate gallery, London.\n\nNo such word exists in the Tahitian language. \n\nGauguin has this time mistaken two glottal stops for h-sounds. In reality, the word he heard was doubtless fa'ai'ei'e which means To beautify, adorn, embellish. The sort of beautification the word usually denotes is the effort a man or woman makes to be more attractive, before going to a date or ball, by putting on his or her best clothes, combing the hair, perfuming him- or herself, etc.' L.-J. Bouge has suggested (in Gauguin: sa Vie, son Oeuvre, 1958, p.161) that the inscription should read 'Faa Ineine' (Preparations for a Festival), Gauguin's writing being at fault, but the two H's seem quite unmistakable.\n\nIn its format this picture resembles 'D'où venons-nous? Que sommes-nous? Où allons-nous?' (Boston Museum of Fine Arts), on which he was working at the end of 1897. Preoccupied with thoughts of suicide, Gauguin painted 'D'où venons-nous?' as a last great picture, an allegory of life and death, before attempting to kill himself with poison. \n\n'Faa Iheihe' was painted in all probability in February or March and in mood is profoundly different: his interest in life is revived and the painting, turned towards the future, bears the mark of a great calm and serenity. Georges Wildenstein, who underlines the importance of these two works in terms of Gauguin's development, has pointed out that they mark the end of one phase and the beginning of another. Almost all the works associated with 'D'où venons-nous?' are earlier than 1898, and almost all the works connected with 'Faa Iheihe' are later than 1898. As was often Gauguin's practice, more or less the same figures and poses appear again in other pictures. The one most closely related to the present work is 'Rupe Rupe' of 1899 (The Hermitage, Leningrad), in which the three women on the left and the horseman reappear, slightly modified; the middle section has been omitted.\n\nLike various of Gauguin's other paintings from 1891 onwards, 'Faa Iheihe' shows the influence of Javanese sculptured friezes: this appears not only in the frieze-like conception, but in the attitude of certain figures such as the woman at the centre with the palm of her hand raised between her breasts. Two photographs of details from the decoration of the Javanese temple of Bârâboudour were found in Gauguin's hut at the time of his death. On the other hand, the dog was adapted from one in a painting by Courbet which had belonged to his guardian Gustave Arosa.",
+          "height": 600,
+          "sha256": "61eaed9b0617abc6ce72608eabd39ed8c3923cc65487731970f860cad6095c71",
+          "url": "collection-media/album-189daecbeac6/011-61eaed9b0617.jpg",
+          "width": 1916
+        }
+      ],
+      "primary_category": "visual-art",
+      "tags": [
+        "visual-art",
+        "culture-events"
+      ],
+      "title": "`Bonjour Monsieur Gauguin` in Budapest. I. Gauguin",
+      "title_translations": {
+        "en": "`Bonjour Monsieur Gauguin` in Budapest. I. Gauguin"
+      }
+    },
+    {
+      "bilingual_complete": true,
+      "comments": [
+        {
+          "id": "comment-1551567731",
+          "text": "Зворот даної листівки з текстом.",
+          "timestamp": 1551567731
+        },
+        {
+          "id": "comment-1551568175",
+          "text": "Звернення угорського регента Горті до \"карпаторусского народа\" (кінець 1938- перша чверть 1939). На архаичном русском языке. Мадярська влада, як і спочатку чехи, вважала, що саме на такому \"язичії\" треба звертатись до місцевого населення. ) Бажаючі можуть вчитатися в текст, повний псевдопатріотичного пафосу і посилань на Бога.",
+          "timestamp": 1551568175
+        },
+        {
+          "id": "comment-1551636726",
+          "text": "Олександр Малеш (р.1957) - Дюрі (полотно, олія, 2012).",
+          "timestamp": 1551636726
+        }
+      ],
+      "content": {
+        "commentary": {
+          "en": "Interwar colour postcards of Mukachevo trace how the city's streets and landmarks were presented while it belonged to Czechoslovakia."
+        },
+        "source": {
+          "language": "uk",
+          "text": "Кольорові листівки Мукачева часів перебування у складі Чехословаччини (1920-39).\nФормально можна навіть говорити за період 1921-39), бо, хоча Тріанонський договір (Тріанонський договір — мирний договір, укладений 4 червня 1920 року між союзними державами Антанти у Першій світовій війні та Королівством Угорщина. Остання погодилася на значні обмеження та втрату територій, у тому числі Закарпаття та усієї Словаччини на користь Чехословацької республіки) був підписаний у 1920 р., офіційно він вступив у дію через рік, у червні 1921 р."
+        },
+        "translations": {
+          "en": "Colour postcards of Mukachevo from the period when the city was part of Czechoslovakia (1920-39).\nStrictly speaking, one could even speak of the period 1921-39, because although the Treaty of Trianon (a peace treaty signed on 4 June 1920 between the Allied Powers of the Entente in the First World War and the Kingdom of Hungary; the latter agreed to significant restrictions and the loss of territories, including Transcarpathia and all of Slovakia, to the Czechoslovak Republic) was signed in 1920, it officially entered into force a year later, in June 1921."
+        }
+      },
+      "date": "2019-03-03",
+      "id": "album-18c0c4b27e2d",
+      "media": [
+        {
+          "alt": "Mukačevo, Podkarpatská Rus - 1930-і р.р.",
+          "height": 600,
+          "sha256": "6540f842d1e269c40b6a60a86fcf306a746e5266013fffb1f164f336e179862f",
+          "url": "collection-media/album-18c0c4b27e2d/000-6540f842d1e2.jpg",
+          "width": 917
+        },
+        {
+          "alt": "Mukačevo, Podkarpatská Rus - 1920-і р.р.",
+          "height": 600,
+          "sha256": "c4f93e12a05a61bf51d0a1ffc0b02726572036757fc9d976afec7d1d5d36efd0",
+          "url": "collection-media/album-18c0c4b27e2d/001-c4f93e12a05a.jpg",
+          "width": 974
+        },
+        {
+          "alt": "Mukačevo, Podkarpatská Rus - 1930-і р.р.",
+          "height": 600,
+          "sha256": "8c2d37f7a729af1314d40c4686ac75b522ef4c795ef5b326aab6e74f5b678fce",
+          "url": "collection-media/album-18c0c4b27e2d/002-8c2d37f7a729.jpg",
+          "width": 947
+        },
+        {
+          "alt": "Mukačevo, Podkarpatská Rus - ulice, kostel, most, náměstí, budovy, etc. 1929.\nНабір листівок з видами Мукачева, 1929-й рік.",
+          "height": 1024,
+          "sha256": "a8a3949575e7f5c7e18775e40d616cdde90c98f781dcea770ec0a5b5b5dfa3ac",
+          "url": "collection-media/album-18c0c4b27e2d/003-a8a3949575e7.jpg",
+          "width": 578
+        },
+        {
+          "alt": "Mukačevo (Munkacs), hrad, 1920-25.\nМукачево, замок.",
+          "height": 600,
+          "sha256": "2bba6b1035302faa82557630eac8f2501fda391c219ea0d010209123f9f44148",
+          "url": "collection-media/album-18c0c4b27e2d/004-2bba6b103530.jpg",
+          "width": 986
+        },
+        {
+          "alt": "Замок у Мукачеві, 1920-30-і р.р.",
+          "height": 600,
+          "sha256": "99d1f0e46b198cee07715905c420920bd1b3c893744e6d3b44a21d62b55cd4d3",
+          "url": "collection-media/album-18c0c4b27e2d/005-99d1f0e46b19.jpg",
+          "width": 953
+        },
+        {
+          "alt": "Mukačevo (Munkacs), hrad, 1920-25.\nМукачево, замок.",
+          "height": 600,
+          "sha256": "d71834f360ebe0cdd27a8019cbba9bc022fd5f2aa2eef017bb24e062d22dbb7b",
+          "url": "collection-media/album-18c0c4b27e2d/006-d71834f360eb.jpg",
+          "width": 929
+        },
+        {
+          "alt": "Mukačevo (Munkacs), hrad, 1920-25.\nМукачево, замок.",
+          "height": 600,
+          "sha256": "b64f827cb76221d2e0ce02d0e55346e8abed4c33b6bc2596b6265520dea2576e",
+          "url": "collection-media/album-18c0c4b27e2d/007-b64f827cb762.jpg",
+          "width": 933
+        },
+        {
+          "alt": "Замок у Мукачеві, 1920-30-і р.р.\nМукачево, замок.",
+          "height": 600,
+          "sha256": "80be08efbf0268b3cc55189d769960f98bc1a44bfdf64c490989f49ac59a0a56",
+          "url": "collection-media/album-18c0c4b27e2d/008-80be08efbf02.jpg",
+          "width": 1004
+        },
+        {
+          "alt": "Podkarpatská Rus, Mukačevo, hrad. 1920-30-і р.р.\nМукачево, замок.",
+          "height": 600,
+          "sha256": "e6bb268cc11190cd5ed1d58009d9f704ad3ac07edc732b73afb8c7bd4047c145",
+          "url": "collection-media/album-18c0c4b27e2d/009-e6bb268cc111.jpg",
+          "width": 973
+        },
+        {
+          "alt": "Podkarpatská Rus - Mukačevo, панорама міста, 1918-25.",
+          "height": 600,
+          "sha256": "3fdda137a7d1d6e214fda5847afbf78a36eab2dab0897cc672b6dc7b81176886",
+          "url": "collection-media/album-18c0c4b27e2d/010-3fdda137a7d1.jpg",
+          "width": 930
+        },
+        {
+          "alt": "Podkarpatská Rus - Mukačevo. 1920-25.",
+          "height": 600,
+          "sha256": "83effd051094cd09509dbec96dcd5a486ef4074f87e25c310e71b3373271cffd",
+          "url": "collection-media/album-18c0c4b27e2d/011-83effd051094.jpg",
+          "width": 935
+        }
+      ],
+      "primary_category": "vintage-postcards-ephemera",
+      "tags": [
+        "vintage-postcards-ephemera",
+        "history-heritage-memory",
+        "places-architecture-travel"
+      ],
+      "title": "Colour Postcards of Mukachevo from Czechoslovak period (1920-39)",
+      "title_translations": {
+        "en": "Colour Postcards of Mukachevo from Czechoslovak period (1920-39)"
+      }
+    },
+    {
+      "bilingual_complete": true,
+      "comments": [],
+      "content": {
+        "commentary": {
+          "en": "A 2014 visit to the grounds of Camp Nou: the family stops outside the stadium rather than in the stands."
+        },
+        "source": {
+          "language": "uk",
+          "text": "2014.05.02.  - Barcelona, Camp Nou. \nЛігво \"Барселони\". Всередину, на жаль, не заходили, тільки трохи пофоткались перед стадіоном."
+        },
+        "translations": {
+          "en": "2014.05.02. - Barcelona, Camp Nou. The lair of \"Bar?a\". Unfortunately we did not go inside, we only took a few photos in front of the stadium."
+        }
+      },
+      "date": "2014-06-09",
+      "id": "album-18ee18b585ea",
+      "media": [
+        {
+          "alt": "Взагалі-то, ми Realісти, але ситуація зобов'язує :)",
+          "height": 600,
+          "sha256": "faae56568261f139de1c27d030d3a8514fe4dcaf6ce256a7883e6a1b03c4a749",
+          "url": "collection-media/album-18ee18b585ea/000-faae56568261.jpg",
+          "width": 898
+        },
+        {
+          "alt": "Kata és Barca.",
+          "height": 600,
+          "sha256": "622334d5cd870f4c40238060d2e45b71d9e10d9014e948f543d57624be7b9294",
+          "url": "collection-media/album-18ee18b585ea/001-622334d5cd87.jpg",
+          "width": 837
+        },
+        {
+          "alt": "Два пам'ятники - колишньому президенту Барси Франсеску Міро-Сансу, який в кінці 50х р.р. ХХ ст. ініціював побудову даного стадіону, і футболу. Біля останнього пам'ятника була навіть невеличка черга з дівчат і жінок, які хотіли сфотографуватися, тримаючись за м'яч. Цікаво, що він для них означає? :)",
+          "height": 600,
+          "sha256": "191374094d7ff87a3fb7c2243f4e83c9fe452f2ed57ce0db88fea503fa736e54",
+          "url": "collection-media/album-18ee18b585ea/002-191374094d7f.jpg",
+          "width": 873
+        },
+        {
+          "alt": "Наступна жінка з мячем. Я так і не зрозумів магію його притяжливості. Хто знає межі жіночої фантазіїї, відгукніться, хай хоч подивлюся на таких.",
+          "height": 600,
+          "sha256": "a65fdea020991d5e190eb4756a37ddd80b41444bf433922ebf2e3d27f8c9046f",
+          "url": "collection-media/album-18ee18b585ea/003-a65fdea02099.jpg",
+          "width": 939
+        },
+        {
+          "alt": "На фоні стадіону.",
+          "height": 600,
+          "sha256": "e065e260985ad0b7908047e5a9473216bd5094c3d4b032c908892897e965678e",
+          "url": "collection-media/album-18ee18b585ea/004-e065e260985a.jpg",
+          "width": 898
+        },
+        {
+          "alt": "Член команди Михайло. Замість Пуйоля, який цього року все одно пішов \"на пенсію\". :)",
+          "height": 600,
+          "sha256": "5a1d1eb5b463d8098b6cc3102ddce1958587db84d30205bb71ac4fe50b99dc63",
+          "url": "collection-media/album-18ee18b585ea/005-5a1d1eb5b463.jpg",
+          "width": 898
+        },
+        {
+          "alt": "І Єва тут була, мужньо витерпівши наші фотографічні вибрики. От її чавунний мяч не привабив. :) \nБувай, \"Новий Стадіон\", у Барселоні ще дуже багато цікавих місць.",
+          "height": 600,
+          "sha256": "c54503524bd0f55d810d5a65c473cf1796c444d922ac30e8cf04fb4dd8519886",
+          "url": "collection-media/album-18ee18b585ea/006-c54503524bd0.jpg",
+          "width": 1046
+        }
+      ],
+      "primary_category": "leisure",
+      "tags": [
+        "leisure",
+        "sports",
+        "places-architecture-travel"
+      ],
+      "title": "Camp Nou, Barcelona",
+      "title_translations": {
+        "en": "Camp Nou, Barcelona"
+      }
+    },
+    {
+      "bilingual_complete": true,
+      "comments": [],
+      "content": {
+        "commentary": {
+          "en": "Notes on a 2017 visit to Stonehenge, with the monument's setting and name explained."
+        },
+        "source": {
+          "language": "en",
+          "text": "Stonehenge, prehistoric stone circle monument, cemetery, and archaeological site located on Salisbury Plain, about 13 km north of Salisbury, Wiltshire, England. It was built in six stages between 3000 and 1520 ВС, during the transition from the Neolithic Period to the Bronze Age. As a prehistoric stone circle, it is unique because of its artificially shaped sarsen stones and because of the remote origin of its smaller bluestones from 160–240 km away, in South Wales. The name of the monument probably derives from the Saxon stan-hengen, meaning “stone hanging” or “gallows.”\n\n2017.08.06."
+        },
+        "translations": {
+          "uk": "?????????? ? ??????????? ??????? ? ??????? ???? ? ???????, ????????? ? ????????????? ??'??? ?? ?????????????? ???????, ????????? ?? 13 ?? ?? ?????? ??? ????????, ???????, ??????. ??? ????????? ? ????? ?????? ??? 3000 ? 1520 ??. ?? ?. ?., ??? ??? ???????? ??? ??????? ?? ????????? ????. ?? ??????????? ???'??? ????, ??? ?????????? ??????? ?????? ?????????? ?????????? ??????? ? ???????? ?????????? ?????? ????????? ??????? ?? ?????????? ??????, ?? 160?240 ?? ??????. ????? ???'????, ????????, ???????? ??? ???????????? stan-hengen ? \"?????????? ??????\" ??? \"????????\".\n\n2017.08.06."
+        }
+      },
+      "date": "2017-08-24",
+      "id": "album-77490abbce83",
+      "media": [
+        {
+          "alt": "Panoramic view of Stonehenge, UK",
+          "height": 600,
+          "sha256": "118bd422f3bf4dc3c952b08f02fb616f1d95fea7b6d9418c60ead4765d9324f3",
+          "url": "collection-media/album-77490abbce83/000-118bd422f3bf.jpg",
+          "width": 970
+        },
+        {
+          "alt": "Ground view of Stonehenge\n\n2017.08.06",
+          "height": 600,
+          "sha256": "3812c05d5d922eccc9f187c90f83952c6cfbd034d3b6a2bf26d7c2d4d728c650",
+          "url": "collection-media/album-77490abbce83/001-3812c05d5d92.jpg",
+          "width": 1136
+        },
+        {
+          "alt": "Guard of Stonehenge\nТипу охоронець цього сакрального місця. )",
+          "height": 600,
+          "sha256": "4c51909a9848f582651f82d560c9299a2cf57dd4ae82df3463e29477fcbfacfd",
+          "url": "collection-media/album-77490abbce83/002-4c51909a9848.jpg",
+          "width": 948
+        },
+        {
+          "alt": "Numerous visitors of Stonehenge\nВсі хочуть сфотографувати це каміння)\n\n2017.08.06",
+          "height": 600,
+          "sha256": "5424c4c7491e36a3b008fa51a76fe2399aa62dcd3be4daa82848861db1728505",
+          "url": "collection-media/album-77490abbce83/003-5424c4c7491e.jpg",
+          "width": 936
+        },
+        {
+          "alt": "Spirit of Stonehenge\nДух Стоунгенджа.\n\n2017.08.06, \nnear 17.30",
+          "height": 1124,
+          "sha256": "98e07b05cdd13c0c426b81affb166afd9c7ee1ae703d09fd3c9990458995a75f",
+          "url": "collection-media/album-77490abbce83/004-98e07b05cdd1.jpg",
+          "width": 843
+        },
+        {
+          "alt": "Sunrise in Stonehehge",
+          "height": 960,
+          "sha256": "c45166b068d2cbe18f9c1b6642b538067e650444e7de0522d56e228999758345",
+          "url": "collection-media/album-77490abbce83/005-c45166b068d2.jpg",
+          "width": 803
+        },
+        {
+          "alt": "God of Stonehenge\n\nБог Стоунгенджа. Обличчя, що визирає з правічного каменю...\n\n2017.08.06.",
+          "height": 600,
+          "sha256": "b3ee15ced944a028415bb35582b8f4787b73c23e5062ce1911a5912a37fe92cb",
+          "url": "collection-media/album-77490abbce83/006-b3ee15ced944.jpg",
+          "width": 914
+        },
+        {
+          "alt": "Goddess of Stonehenge )\nТам, де є Бог, має бути і Богиня. )\n\nФон - квітковий луг по дорозі до Стоунгенджа\n\n2017.08.06",
+          "height": 600,
+          "sha256": "79d3d4fe9bac6448f764c2ea4c9d3e88af31d31db58466f27e9000fe3c3e397f",
+          "url": "collection-media/album-77490abbce83/007-79d3d4fe9bac.jpg",
+          "width": 1044
+        },
+        {
+          "alt": "Souvenirs of Stonehenge :)",
+          "height": 600,
+          "sha256": "4f42a1a1ed283e28ec54dc11fc65f442b0847d16c99f39fc6983c2b4d1c1261a",
+          "url": "collection-media/album-77490abbce83/008-4f42a1a1ed28.jpg",
+          "width": 1165
+        }
+      ],
+      "primary_category": "places-architecture-travel",
+      "tags": [
+        "places-architecture-travel",
+        "history-heritage-memory"
+      ],
+      "title": "Once in Stonehenge",
+      "title_translations": {
+        "uk": "Once in Stonehenge"
+      }
+    },
+    {
+      "bilingual_complete": true,
+      "comments": [
+        {
+          "id": "comment-1571861561",
+          "text": "Скріншот з відео на відкритті виставки біля цієї картини.",
+          "timestamp": 1571861561
+        },
+        {
+          "id": "comment-1571861883",
+          "text": "Художник біля картини, 18.10.19. Фото сайту Ua-Reporter.",
+          "timestamp": 1571861883
+        },
+        {
+          "id": "comment-1572033998",
+          "text": "Hippocrates' Night. Special Room. У цьому відео - уривки виступу Михайла Івановича на Гіпократі-2011: https://www.youtube.com/watch?v=xNPfWHoL0Gs&t=35s",
+          "timestamp": 1572033998
+        },
+        {
+          "id": "comment-1572034081",
+          "text": "Ще один скріншот з Гіпократа-2011. )",
+          "timestamp": 1572034081
+        },
+        {
+          "id": "comment-1572034913",
+          "text": "Студентський рімейк відомого голівудського фільму з ужгородсько-медичним колоритом (2015). У ролі доц. Михайла Лазорика - Віталій Кочмарь. :)  https://www.youtube.com/watch?v=8TnnL-vSltw&t=47s",
+          "timestamp": 1572034913
+        },
+        {
+          "id": "comment-1636929710",
+          "text": "Необрізана фотографія.",
+          "timestamp": 1636929710
+        },
+        {
+          "id": "comment-1644147833",
+          "text": "Підпис художника на картині.",
+          "timestamp": 1644147833
+        },
+        {
+          "id": "comment-1644148593",
+          "text": "Підпис Ференца Ерделі до переїзду в США (до 1939-го р.).",
+          "timestamp": 1644148593
+        },
+        {
+          "id": "comment-1644148859",
+          "text": "Найдорожча картина художника, яка була продана на аукціоні Сотбіс в Нью-Йорку за понад 43 тисячі доларів. \"Fish Market\", американський період творчості.",
+          "timestamp": 1644148859
+        },
+        {
+          "id": "comment-1644152913",
+          "text": "Погуглив відносно цієї ручної хижої пташки. ) Це беркут (Aquila chrysaetus). Не орел, і до франкового Захара Беркута не має відношення, та все ж... :)",
+          "timestamp": 1644152913
+        }
+      ],
+      "content": {
+        "commentary": {
+          "en": "A mixed album of key photographs, including exhibition views and paintings by Transcarpathian artists."
+        },
+        "source": {
+          "language": "uk",
+          "text": "Основні світлини"
+        },
+        "translations": {
+          "en": "Main photographs"
+        }
+      },
+      "date": "2022-04-15",
+      "id": "album-9d67c825d9c2",
+      "media": [
+        {
+          "alt": "Цюріх, \n2018.08.16",
+          "height": 614,
+          "sha256": "60e67db1aaca3949591f722ef9f6619608fb801f0fce9101b1705e94e980e4fd",
+          "url": "collection-media/album-9d67c825d9c2/000-60e67db1aaca.jpg",
+          "width": 614
+        },
+        {
+          "alt": "Згадуючи літо.\n\nАбатство Мон-Сен-Мішель, Нормандія, Франція.\nMont-Saint-Michel Abbey, Normandie, France.\n2019.07.25.",
+          "height": 614,
+          "sha256": "e52bc8b59bfa17f1a8bddaf79478b07260e6148dbb1115acaf3faa50d4c1d1fe",
+          "url": "collection-media/album-9d67c825d9c2/001-e52bc8b59bfa.jpg",
+          "width": 614
+        },
+        {
+          "alt": "Основні світлини",
+          "height": 613,
+          "sha256": "04292b5ac9f98fca517df50005f3f73acfd633a55f9d56ed29b3f202f2b970f9",
+          "url": "collection-media/album-9d67c825d9c2/002-04292b5ac9f9.jpg",
+          "width": 613
+        },
+        {
+          "alt": "Основні світлини",
+          "height": 1499,
+          "sha256": "3783eafc1a20de2cfe8ffe1ed806e57eeed2d637ca70ec68146d000b46f0f357",
+          "url": "collection-media/album-9d67c825d9c2/003-3783eafc1a20.jpg",
+          "width": 843
+        },
+        {
+          "alt": "Основні світлини",
+          "height": 600,
+          "sha256": "162e5e60c5859b8a05c112493f9baa509f9e569c4bfa9fe7a00d2de23bc469b6",
+          "url": "collection-media/album-9d67c825d9c2/004-162e5e60c585.jpg",
+          "width": 1067
+        },
+        {
+          "alt": "Основні світлини",
+          "height": 600,
+          "sha256": "7a36e3498614ffc7232da2bb3863031078dbdc8eb322b872d4849074296119c4",
+          "url": "collection-media/album-9d67c825d9c2/005-7a36e3498614.jpg",
+          "width": 865
+        },
+        {
+          "alt": "Основні світлини",
+          "height": 600,
+          "sha256": "45594cd8f07a3116617e62cee97f6d0810c88ad7c4496b377ce91008ece13ade",
+          "url": "collection-media/album-9d67c825d9c2/006-45594cd8f07a.jpg",
+          "width": 800
+        },
+        {
+          "alt": "Catacombs of Octavianus, Emperor of Rome (Split, Croatia) - 2009.06.30",
+          "height": 1265,
+          "sha256": "5d7a05cbf3e1eb80584ef6928d9f126a97c4ac05c914fc6549e33f2b970523ca",
+          "url": "collection-media/album-9d67c825d9c2/007-5d7a05cbf3e1.jpg",
+          "width": 843
+        },
+        {
+          "alt": "Основні світлини",
+          "height": 720,
+          "sha256": "81d3faaabea10e3a6717e3cf3e66383dc8fc6e2f690624262b5c2c33d15355f8",
+          "url": "collection-media/album-9d67c825d9c2/008-81d3faaabea1.jpg",
+          "width": 684
+        },
+        {
+          "alt": "Меморіальна стелла із зверненнями до Всевишнього мовами народів світу.",
+          "height": 912,
+          "sha256": "a496b6d98d089df76c1144ccebd3cf926fca3b117362c3cf93156a2657313032",
+          "url": "collection-media/album-9d67c825d9c2/009-a496b6d98d08.jpg",
+          "width": 843
+        },
+        {
+          "alt": "2014.11.",
+          "height": 843,
+          "sha256": "05924a14dbf7daf3b49aa0901cbe052e8d225ea5c09155de895b52b3fec37485",
+          "url": "collection-media/album-9d67c825d9c2/010-05924a14dbf7.jpg",
+          "width": 843
+        },
+        {
+          "alt": "2015.08.07\nColmar, France",
+          "height": 843,
+          "sha256": "d1188097772f988d17366ac68ea8f0c71cc73fbc1f4976dcf2a8baa49bc28b34",
+          "url": "collection-media/album-9d67c825d9c2/011-d1188097772f.jpg",
+          "width": 843
+        }
+      ],
+      "primary_category": "places-architecture-travel",
+      "tags": [
+        "places-architecture-travel",
+        "history-heritage-memory"
+      ],
+      "title": "Основні світлини",
+      "title_translations": {
+        "en": "Main photographs"
+      }
+    },
+    {
+      "bilingual_complete": true,
+      "comments": [],
+      "content": {
+        "commentary": {
+          "en": "Photo sketches from a 2017 Cantus choir concert of contemporary Grammy-winning composers in Uzhhorod."
+        },
+        "source": {
+          "language": "uk",
+          "text": "Концерт хору Кантус в атріумі будинку облдержадміністрації, 2017.05.23. Твори сучасних композиторів - лауреатів Греммі. Прийшли ті, кому дійсно було цікаво, а Кантус, як завжди, на висоті.\n\nСуб'єктивні фотозамальовки з події. )"
+        },
+        "translations": {
+          "en": "A concert by the Cantus choir in the atrium of the regional state administration building, 2017.05.23. Works by contemporary Grammy-winning composers. Those who came really were interested, and Cantus, as always, was at its best.\n\nSubjective photo sketches from the event. )"
+        }
+      },
+      "date": "2017-05-24",
+      "id": "album-b992b9b4a665",
+      "media": [
+        {
+          "alt": "Перед концертом в Атріумі.",
+          "height": 600,
+          "sha256": "825081e9ecb5304842ce58cc907ff5e1d8bf4b4a7434c372ea1c5c864b6bb40e",
+          "url": "collection-media/album-b992b9b4a665/000-825081e9ecb5.jpg",
+          "width": 1098
+        },
+        {
+          "alt": "Василь та Світлана Рошки : \"Вітаємо всіх, хто нас знає\" :)",
+          "height": 600,
+          "sha256": "432dca7b9f5b21dd77ef9c3a9ca1a0401576bb4f6388caaf7b1ad1d62159e97b",
+          "url": "collection-media/album-b992b9b4a665/001-432dca7b9f5b.jpg",
+          "width": 981
+        },
+        {
+          "alt": "Еміл Сокач. Представлення учасників концерту і репертуару.",
+          "height": 600,
+          "sha256": "6ac8c34f77eb390da86ca709a541de6acaf35777c8cb93659d0009d710fbce9e",
+          "url": "collection-media/album-b992b9b4a665/002-6ac8c34f77eb.jpg",
+          "width": 1042
+        },
+        {
+          "alt": "Учасники концерту - струнний квартет. Крістіна Сурма, Юлія Рошко, Іван Кіс, Петро Сокач.",
+          "height": 862,
+          "sha256": "f26698c57ba54f5a9cf62c77a15864bac6ad96e3954f78304bce78370c08759a",
+          "url": "collection-media/album-b992b9b4a665/003-f26698c57ba5.jpg",
+          "width": 843
+        },
+        {
+          "alt": "Учасники концерту - хористи.",
+          "height": 956,
+          "sha256": "11c94601ad9f3be0d3cc9b29598e48a845910a6c2a6d508f85b417dfb9522a95",
+          "url": "collection-media/album-b992b9b4a665/004-11c94601ad9f.jpg",
+          "width": 843
+        },
+        {
+          "alt": "\"Увага...\" )",
+          "height": 600,
+          "sha256": "d9730adb13ddb0a1f33c1cc611e2a90dc919ee268d895acffa49b81011a40107",
+          "url": "collection-media/album-b992b9b4a665/005-d9730adb13dd.jpg",
+          "width": 1145
+        },
+        {
+          "alt": "Помічник диригента :)",
+          "height": 600,
+          "sha256": "210a9e6df0ba40bc4d6377a408ef74100dd8d2e0e7f3a70beacff7cacc78eaff",
+          "url": "collection-media/album-b992b9b4a665/006-210a9e6df0ba.jpg",
+          "width": 800
+        },
+        {
+          "alt": "Черговий номер",
+          "height": 600,
+          "sha256": "13a0f8db55921a8e6069fe808a5617dee1167593370305180bc28b070ea29229",
+          "url": "collection-media/album-b992b9b4a665/007-13a0f8db5592.jpg",
+          "width": 873
+        },
+        {
+          "alt": "За фортепіано",
+          "height": 600,
+          "sha256": "b14742f1ef2859c1b3844263033d790051192b9faae1124be7997efc13ced10a",
+          "url": "collection-media/album-b992b9b4a665/008-b14742f1ef28.jpg",
+          "width": 995
+        },
+        {
+          "alt": "\"Piano plano...\"",
+          "height": 837,
+          "sha256": "de76c2fc453d72a0e637fcbccd7ce5975679260eda44f5429cde666efb30f04c",
+          "url": "collection-media/album-b992b9b4a665/009-de76c2fc453d.jpg",
+          "width": 843
+        },
+        {
+          "alt": "\"Краще bravissimo!\"",
+          "height": 600,
+          "sha256": "10eb6d83ed7aef8c96a08a334550b4eda50b5b16e94931df6afcf56790b7f9d3",
+          "url": "collection-media/album-b992b9b4a665/010-10eb6d83ed7a.jpg",
+          "width": 994
+        },
+        {
+          "alt": "Батько і син. \nЕміл і Петро Сокачі.",
+          "height": 600,
+          "sha256": "ce21394bdf75c63963e75f738492f1f6f56e2099bcaeaa2a3ceae8f134de4594",
+          "url": "collection-media/album-b992b9b4a665/011-ce21394bdf75.jpg",
+          "width": 1039
+        }
+      ],
+      "primary_category": "music-performing-arts",
+      "tags": [
+        "music-performing-arts",
+        "culture-events"
+      ],
+      "title": "Cantus. \"Світла ніч душі\"",
+      "title_translations": {
+        "en": "Cantus. \"Light Night of the Soul\""
+      }
+    },
+    {
+      "bilingual_complete": true,
+      "comments": [],
+      "content": {
+        "commentary": {
+          "en": "A family visit to the Greek Catholic shrine at M?riap?cs on 10 August 2014."
+        },
+        "source": {
+          "language": "en",
+          "text": "2014.08.10, with parents."
+        },
+        "translations": {
+          "uk": "2014.08.10, ????? ?? ????????."
+        }
+      },
+      "date": "2014-08-11",
+      "id": "album-c5a88ff9454b",
+      "media": [
+        {
+          "alt": "St. Michael basilica with famous St. Mary from Máriapócs.",
+          "height": 600,
+          "sha256": "8c1c9db71714a52b9d8e4b51b2491339fee6fbcb6def226f0d63a32d7c2f59c7",
+          "url": "collection-media/album-c5a88ff9454b/000-8c1c9db71714.jpg",
+          "width": 888
+        },
+        {
+          "alt": "St. Michael basilica.",
+          "height": 556,
+          "sha256": "2fa3eb90c8406a60a18502718f02024b3164d6a84cb3ca1f8becb16b123417e7",
+          "url": "collection-media/album-c5a88ff9454b/001-2fa3eb90c840.jpg",
+          "width": 1024
+        },
+        {
+          "alt": "St. Michael basilica.",
+          "height": 600,
+          "sha256": "ea417d8d9e93ba7fc4b72857a7f4f53cf7013b5e8a67962914c6bda48ef01ff5",
+          "url": "collection-media/album-c5a88ff9454b/002-ea417d8d9e93.jpg",
+          "width": 898
+        },
+        {
+          "alt": "Son Michael",
+          "height": 600,
+          "sha256": "67a1d168980f7a5b02fa468d9ea83efb9dd2a67e5e56b719e6554a98459f49f9",
+          "url": "collection-media/album-c5a88ff9454b/003-67a1d168980f.jpg",
+          "width": 898
+        },
+        {
+          "alt": "St. Michael basilica and Hungarian woman in folk dress.",
+          "height": 579,
+          "sha256": "50ca5adf1e6121c27ae482ae6742ea86409e9e05e827c9c6db4235769939fc4b",
+          "url": "collection-media/album-c5a88ff9454b/004-50ca5adf1e61.jpg",
+          "width": 1024
+        },
+        {
+          "alt": "Іnside the church",
+          "height": 600,
+          "sha256": "0a8ef4f5b03c76f476a817bbd3f58f299c2a352d903a5e4f4447418fe0e1669a",
+          "url": "collection-media/album-c5a88ff9454b/005-0a8ef4f5b03c.jpg",
+          "width": 941
+        },
+        {
+          "alt": "St. Mary  icon from Máriapócs.",
+          "height": 591,
+          "sha256": "700fa237defb51406f7a9a4f8c2c86109d668f748502cb60addc40be93cfd421",
+          "url": "collection-media/album-c5a88ff9454b/006-700fa237defb.jpg",
+          "width": 960
+        },
+        {
+          "alt": "St. Mary  icon from Máriapócs.",
+          "height": 523,
+          "sha256": "ac34d7d73b349307537afabe3821bc0e7f8036dc1981bbbd77dd539e38cbbd95",
+          "url": "collection-media/album-c5a88ff9454b/007-ac34d7d73b34.jpg",
+          "width": 1024
+        },
+        {
+          "alt": "Eve near icon.",
+          "height": 600,
+          "sha256": "29f067b51f4246a08d0ce828963ab1067fbaa7704b1cb095929b43680491a3e0",
+          "url": "collection-media/album-c5a88ff9454b/008-29f067b51f42.jpg",
+          "width": 898
+        },
+        {
+          "alt": "Father near icon.",
+          "height": 600,
+          "sha256": "3329abf6dd5536519e9338239c3ef3e11fda16ce4cef73f68e44eff6ae758ec6",
+          "url": "collection-media/album-c5a88ff9454b/009-3329abf6dd55.jpg",
+          "width": 898
+        },
+        {
+          "alt": "Family inside the church.",
+          "height": 593,
+          "sha256": "7dc206d75f81d8add1266ebf21f8c7eac98a52172fcda6e9d3e12c79f2e04de6",
+          "url": "collection-media/album-c5a88ff9454b/010-7dc206d75f81.jpg",
+          "width": 1024
+        },
+        {
+          "alt": "Parents Oxana and Michael. Listening to God.",
+          "height": 540,
+          "sha256": "85e770b0749bf55f91dfa7a2e9921beeb08be28963d7457c48869ae96bf6b3cc",
+          "url": "collection-media/album-c5a88ff9454b/011-85e770b0749b.jpg",
+          "width": 1024
+        }
+      ],
+      "primary_category": "religion-sacral",
+      "tags": [
+        "places-architecture-travel",
+        "religion-sacral"
+      ],
+      "title": "Máriapócs, Hungary",
+      "title_translations": {
+        "uk": "M?riap?cs, Hungary"
+      }
+    },
+    {
+      "bilingual_complete": true,
+      "comments": [],
+      "content": {
+        "commentary": {
+          "en": "A small Valentine's Day 2014 album of Ukrainian folk motifs and love-themed folk art."
+        },
+        "source": {
+          "language": "uk",
+          "text": "Актуальна українська народна творчість до Дня Закоханих-2014."
+        },
+        "translations": {
+          "en": "Contemporary Ukrainian folk art for Valentine's Day 2014."
+        }
+      },
+      "date": "2014-02-15",
+      "id": "album-d0d402951ce2",
+      "media": [
+        {
+          "alt": "LoveUkraine",
+          "height": 600,
+          "sha256": "20896ab711ccd3ebe0b67c48794109ff907a84cd5779a5ab68525c7addeb2c17",
+          "url": "collection-media/album-d0d402951ce2/000-20896ab711cc.jpg",
+          "width": 800
+        },
+        {
+          "alt": "LoveUkraine",
+          "height": 518,
+          "sha256": "de09ae74b8caf8ebf478c997d1b8a423a45b914e1d5af68d1844a1d9c4b435ba",
+          "url": "collection-media/album-d0d402951ce2/001-de09ae74b8ca.jpg",
+          "width": 370
+        },
+        {
+          "alt": "Love&Revolution",
+          "height": 434,
+          "sha256": "82c8c9b9bbaa4ce40d860a1686a026adcef7140e84e3267ad28754a2ceffa968",
+          "url": "collection-media/album-d0d402951ce2/002-82c8c9b9bbaa.jpg",
+          "width": 403
+        },
+        {
+          "alt": "Я люблю те, що ти...",
+          "height": 218,
+          "sha256": "28eb8280c9b3cb71cd0a00aa36dc114dcd404b59caa4d0902165438bf6c04c80",
+          "url": "collection-media/album-d0d402951ce2/003-28eb8280c9b3.jpg",
+          "width": 403
+        },
+        {
+          "alt": "Anna Vasunyk - Happy Valentine, Ukraine",
+          "height": 600,
+          "sha256": "8643f68ad97e03c7ac795d4240080919e496f5feb796254bd26ddbb0ced524f8",
+          "url": "collection-media/album-d0d402951ce2/004-8643f68ad97e.jpg",
+          "width": 851
+        },
+        {
+          "alt": "Юрій Журавель - Валентинка для влади",
+          "height": 960,
+          "sha256": "d72acc0fbe6cc8874fc28f4b736a2ecaa0b949e6f2bbcdb21af4bcd23f15bcb4",
+          "url": "collection-media/album-d0d402951ce2/005-d72acc0fbe6c.jpg",
+          "width": 708
+        },
+        {
+          "alt": "03 Цей амурчик не для нас",
+          "height": 640,
+          "sha256": "828badb5393c3ae41092a4f6e0b10765fc24372cf5fec3f554dd38e0327ce44a",
+          "url": "collection-media/album-d0d402951ce2/006-828badb5393c.jpg",
+          "width": 799
+        },
+        {
+          "alt": "Провладний Амур. Марна спроба досягти їхніх сердець.",
+          "height": 640,
+          "sha256": "28810d527e03bef4046fc0e0f99924aaa833a7e2d7ab7243196f97f980bb0d49",
+          "url": "collection-media/album-d0d402951ce2/007-28810d527e03.jpg",
+          "width": 842
+        },
+        {
+          "alt": "Здавайся в полон...",
+          "height": 600,
+          "sha256": "af4dfa74d0d5315d9ed6a1495e643cd814d6152bb1df402ece0fde4ed7787c16",
+          "url": "collection-media/album-d0d402951ce2/008-af4dfa74d0d5.jpg",
+          "width": 600
+        },
+        {
+          "alt": "Любов на барикадах",
+          "height": 600,
+          "sha256": "77008b5b4782b1cde8029c46f7289e5edc5f23c5a32a8b6ab1ada9f91a3baa93",
+          "url": "collection-media/album-d0d402951ce2/009-77008b5b4782.jpg",
+          "width": 600
+        },
+        {
+          "alt": "Ми разом",
+          "height": 600,
+          "sha256": "8e34ea96b996a83c1d97e4fb6f2289839e3097ffc24e0757d2ad7bd674aeed76",
+          "url": "collection-media/album-d0d402951ce2/010-8e34ea96b996.jpg",
+          "width": 600
+        },
+        {
+          "alt": "Любов була в Наполеона...",
+          "height": 600,
+          "sha256": "8bd35e0cfbe8fdd028ddca4257e42ef931e43f8a09011cc546efa43aa475540d",
+          "url": "collection-media/album-d0d402951ce2/011-8bd35e0cfbe8.jpg",
+          "width": 600
+        }
+      ],
+      "primary_category": "visual-art",
+      "tags": [
+        "visual-art",
+        "culture-events"
+      ],
+      "title": "Happy Valentine, Ukraine :)",
+      "title_translations": {
+        "en": "Happy Valentine, Ukraine :)"
+      }
+    },
+    {
+      "bilingual_complete": true,
+      "comments": [],
+      "content": {
+        "commentary": {
+          "en": "Portraits and reflections on how history repeats across faces, gestures, and feelings."
+        },
+        "source": {
+          "language": "en",
+          "text": "Natural and public history is still repeating - in events, situations, views, persons, eyes, feelings..."
+        },
+        "translations": {
+          "uk": "???????? ?? ????????? ??????? ???? ???????????? ? ? ??????, ?????????, ????????, ?????, ????, ????????..."
+        }
+      },
+      "date": "2018-07-10",
+      "id": "album-f1d41030cba9",
+      "media": [
+        {
+          "alt": "Éva (1994, Kisvárda, Hungary)",
+          "height": 1262,
+          "sha256": "f196ac6b4d225f1bb9474f6d3bd94682280983a0651ab5b999f89e66c1e60a50",
+          "url": "collection-media/album-f1d41030cba9/000-f196ac6b4d22.jpg",
+          "width": 843
+        },
+        {
+          "alt": "Connection of times - almond eyes",
+          "height": 640,
+          "sha256": "9431f514af829fac4a9bb9c98865c4c273558fbe3c40f5375ee0f84c0d282846",
+          "url": "collection-media/album-f1d41030cba9/001-9431f514af82.jpg",
+          "width": 832
+        },
+        {
+          "alt": "Éva (1996, Bruxelles)",
+          "height": 1171,
+          "sha256": "6b30798bb86f83e96e830dded871f4d311763f7cca3f1d009e79edab1f24e751",
+          "url": "collection-media/album-f1d41030cba9/002-6b30798bb86f.jpg",
+          "width": 843
+        },
+        {
+          "alt": "Connection of times - look",
+          "height": 600,
+          "sha256": "e3427faf43da061a4c96851a884a83d612abbdd0785973bac854940cc1c23901",
+          "url": "collection-media/album-f1d41030cba9/003-e3427faf43da.jpg",
+          "width": 889
+        },
+        {
+          "alt": "Two faces. \nGrasse, France - 2011.07.06",
+          "height": 1499,
+          "sha256": "23262979ce04ef6e08251d51f1553fcec4d158c304326b58812a95d2cd00ead9",
+          "url": "collection-media/album-f1d41030cba9/004-23262979ce04.jpg",
+          "width": 843
+        },
+        {
+          "alt": "Fresco from Pompei (over 2000 years) - Young woman with stylo",
+          "height": 1262,
+          "sha256": "545972f379ef24c30d8351fd4f5d2864e61609c1b3a3682cd93c7b6ef078e600",
+          "url": "collection-media/album-f1d41030cba9/005-545972f379ef.jpg",
+          "width": 843
+        },
+        {
+          "alt": "And one bonus, without Eva. )\n\nConnection of times - reincarnation. :)\nBottega - Blessing little Jesus (first half of ХІV century), Musee Bargello, Florence - \nand Viktor Broniuk (2010), frontman of Ukrainian punk-folk group TIK",
+          "height": 720,
+          "sha256": "84732236f68da201c02697b397e98df0ee006c515dbace0b21e2da6d5da2f9d3",
+          "url": "collection-media/album-f1d41030cba9/006-84732236f68d.jpg",
+          "width": 514
+        }
+      ],
+      "primary_category": "history-heritage-memory",
+      "tags": [
+        "visual-art",
+        "history-heritage-memory",
+        "public-people-portraits"
+      ],
+      "title": "Connection of Times",
+      "title_translations": {
+        "uk": "Connection of Times"
+      }
+    },
+    {
+      "bilingual_complete": true,
+      "comments": [],
+      "content": {
+        "commentary": {
+          "en": "Easter table decorations and folk-inspired rabbit motifs."
+        },
+        "source": {
+          "language": "uk",
+          "text": "Заячі мотиви до пасхального столу :)\nRabbit motives for Easter table :)"
+        },
+        "translations": {
+          "en": "Rabbit motifs for the Easter table :)"
+        }
+      },
+      "date": "2014-04-20",
+      "id": "album-f3caa18d22e6",
+      "media": [
+        {
+          "alt": "Смачного. Bon appetite :)",
+          "height": 633,
+          "sha256": "69a33a061d5130ff4549fb626c3efb8e9fb95dc36d8b82ed49057c74d7605ede",
+          "url": "collection-media/album-f3caa18d22e6/000-69a33a061d51.jpg",
+          "width": 843
+        },
+        {
+          "alt": "Смачного. Bon appetite :)",
+          "height": 600,
+          "sha256": "6401ba4e6f91ed5bf89fede9ebf4eb423e2c72b5add5fd18d27a9b5f6912e445",
+          "url": "collection-media/album-f3caa18d22e6/001-6401ba4e6f91.jpg",
+          "width": 801
+        },
+        {
+          "alt": "Смачного. Bon appetite :)",
+          "height": 768,
+          "sha256": "c6538b718be9a9a5ce329cdd78eab1e488e3d70145da49494ef1119ea4963132",
+          "url": "collection-media/album-f3caa18d22e6/002-c6538b718be9.jpg",
+          "width": 840
+        },
+        {
+          "alt": "Смачного. Bon appetite :)",
+          "height": 600,
+          "sha256": "a015210530e5c06b15e0829f2f2f8dd7e1f11c32fc749614a6e9af3b1729eae3",
+          "url": "collection-media/album-f3caa18d22e6/003-a015210530e5.jpg",
+          "width": 876
+        },
+        {
+          "alt": "Смачного. Bon appetite :)",
+          "height": 600,
+          "sha256": "d8e6f0aa745b34b08efb638c54b31628975a19466c941321c72523cd3cef0628",
+          "url": "collection-media/album-f3caa18d22e6/004-d8e6f0aa745b.jpg",
+          "width": 916
+        },
+        {
+          "alt": "Смачного. Bon appetite :)",
+          "height": 600,
+          "sha256": "79e7dff980ac6fc17ffb4f0789f46f95b62aa97fb7d8b187de299261db5edf9a",
+          "url": "collection-media/album-f3caa18d22e6/005-79e7dff980ac.jpg",
+          "width": 1006
+        },
+        {
+          "alt": "Смачного. Bon appetite :)",
+          "height": 600,
+          "sha256": "409aa6c57c184c29bba050114be212c4c4552e0b78ab2702c12e95c1bde95a33",
+          "url": "collection-media/album-f3caa18d22e6/006-409aa6c57c18.jpg",
+          "width": 898
+        },
+        {
+          "alt": "Смачного. Bon appetite :)",
+          "height": 640,
+          "sha256": "722a6cc77c14ed6598cbe9bb68bba0ae555e3e0eb2dd06cd11e5058dc30e9ced",
+          "url": "collection-media/album-f3caa18d22e6/007-722a6cc77c14.jpg",
+          "width": 832
+        },
+        {
+          "alt": "Смачного. Bon appetite :)",
+          "height": 600,
+          "sha256": "2b4432aea103184ab6a02621bbb8720eccbbc7f4f0de075a37d84f172ff7765b",
+          "url": "collection-media/album-f3caa18d22e6/008-2b4432aea103.jpg",
+          "width": 874
+        },
+        {
+          "alt": "Смачного. Bon appetite :)",
+          "height": 600,
+          "sha256": "361595b20ff7b7e5273fe4fbbb69feadaa0774986d13c9125d2ee24cbe1c7c9a",
+          "url": "collection-media/album-f3caa18d22e6/009-361595b20ff7.jpg",
+          "width": 900
+        },
+        {
+          "alt": "Смачного. Bon appetite :)",
+          "height": 768,
+          "sha256": "ed011b1fee6b73e00b96467c05753c5b66ac7a8516eac01a0e011136d603c22b",
+          "url": "collection-media/album-f3caa18d22e6/010-ed011b1fee6b.jpg",
+          "width": 768
+        },
+        {
+          "alt": "Смачного. Bon appetite :)",
+          "height": 768,
+          "sha256": "09c53e6c2e3017f8d7329d955ef90ba9e129fedcd07d62a58e8ff119125040ce",
+          "url": "collection-media/album-f3caa18d22e6/011-09c53e6c2e30.jpg",
+          "width": 768
+        }
+      ],
+      "primary_category": "visual-art",
+      "tags": [
+        "religion-sacral",
+        "visual-art"
+      ],
+      "title": "Смачного. Bon appetite :)",
+      "title_translations": {
+        "en": "Bon appetite :)"
+      }
+    },
+    {
+      "bilingual_complete": true,
+      "comments": [],
+      "content": {
+        "commentary": {
+          "en": "A 2013 post introducing the Ukrainian rock band Komu Vnyz, with links to their music and early concert footage."
+        },
+        "source": {
+          "language": "uk",
+          "text": "Mузика, яка до душі. Sapienti sat. Розумному досить.\nMusic for my soul.\n\nКому вниз - легендарна рок-група України, з харизматичним фронтменом Андрієм Середою. Грає готик-рок з елементами арт-року і фольку.\nKomu vnyz ( (Someone Down) - legendary rock-group of Ukraine (frontman - Andrey Sereda), plays gothic-rock with elements of classical art and folk.\nOfficial web-site: http://www.komuvnyz.com\nYouTube channel: http://www.youtube.com/user/komuvnyz  \n\nДля початку - сторінками класичної поезії. Відео з концерту у Львівській опері 2006 р.: рок-балада \"Вийди, змучена людьми\" на слова Олександра Олеся та \"Суботів\" (на слова Тараса Шевченка з поеми \"Розрита могила\"). З останньою, самою знаменитою піснею гурту колись, ще на першій Червоній Руті 1989 р. починала народжуватись вільна Україна (пологи, на жаль, ще не скінчились - тому пісні служити народу і надалі).\nTwo classical songs from period 1989-1996, under lyrics of Oleksandr Oles & Taras Shevchenko."
+        },
+        "translations": {
+          "en": "Music for the soul. Sapienti sat.\n\nKomu Vnyz ? a legendary rock band of Ukraine with charismatic frontman Andriy Sereda. They play gothic rock with elements of art rock and folk.\nOfficial website: http://www.komuvnyz.com\nYouTube channel: http://www.youtube.com/user/komuvnyz\n\nTo begin with ? through the pages of classical poetry. Video from the 2006 concert at the Lviv Opera: the rock ballad \"Vyidy, zmuchena liudmy\" to words by Oleksandr Oles and \"Subotiv\" (to words by Taras Shevchenko from the poem \"Rozryta mohyla\"). With the latter, the band's most famous song, free Ukraine once began to be born at the first Chervona Ruta in 1989 (the birth pangs, unfortunately, are not over ? so the songs will keep serving the people).\nTwo classical songs from the period 1989-1996, with lyrics by Oleksandr Oles and Taras Shevchenko."
+        }
+      },
+      "date": "2013-07-13",
+      "id": "post-1373749086",
+      "media": [],
+      "primary_category": "music-performing-arts",
+      "tags": [
+        "music-performing-arts"
+      ],
+      "title": "post-1373749086",
+      "title_translations": {
+        "en": "Music for the soul: Komu Vnyz"
+      }
+    }
+  ],
+  "tags": [
+    {
+      "count": 3,
+      "id": "culture-events"
+    },
+    {
+      "count": 4,
+      "id": "history-heritage-memory"
+    },
+    {
+      "count": 1,
+      "id": "leisure"
+    },
+    {
+      "count": 2,
+      "id": "music-performing-arts"
+    },
+    {
+      "count": 5,
+      "id": "places-architecture-travel"
+    },
+    {
+      "count": 1,
+      "id": "public-people-portraits"
+    },
+    {
+      "count": 2,
+      "id": "religion-sacral"
+    },
+    {
+      "count": 1,
+      "id": "sports"
+    },
+    {
+      "count": 1,
+      "id": "vintage-postcards-ephemera"
+    },
+    {
+      "count": 4,
+      "id": "visual-art"
+    }
+  ],
+  "version": 1
+}
