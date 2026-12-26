@@ -23,25 +23,26 @@ jobs:
           import time
           import urllib.request
 
-          expected = json.load(open("collections.json", encoding="utf-8"))
-          expected_ids = sorted(c["id"] for c in expected.get("collections", []))
+          expected = json.load(open("topics.json", encoding="utf-8"))
+          expected_ids = sorted(t["id"] for t in expected.get("topics", []))
           base = "https://hanycht.github.io"
           deadline = time.time() + 600
           last_error = "not checked"
           while time.time() < deadline:
               try:
                   request = urllib.request.Request(
-                      f"{base}/collections.json",
+                      f"{base}/topics.json",
                       headers={"Cache-Control": "no-cache"},
                   )
                   with urllib.request.urlopen(request, timeout=20) as response:
                       payload = json.loads(response.read().decode("utf-8"))
-                  published_ids = sorted(c["id"] for c in payload.get("collections", []))
-                  with urllib.request.urlopen(f"{base}/index.html", timeout=20) as home:
-                      if home.status != 200:
-                          raise RuntimeError(f"index.html returned HTTP {home.status}")
+                  published_ids = sorted(t["id"] for t in payload.get("topics", []))
+                  for page in ("index.html", "topics.html"):
+                      with urllib.request.urlopen(f"{base}/{page}", timeout=20) as home:
+                          if home.status != 200:
+                              raise RuntimeError(f"{page} returned HTTP {home.status}")
                   if published_ids == expected_ids:
-                      print(f"Published site matches this build ({len(expected_ids)} collections)")
+                      print(f"Published site matches this build ({len(expected_ids)} topics)")
                       sys.exit(0)
                   last_error = f"expected {expected_ids}, found {published_ids}"
               except Exception as exc:  # noqa: BLE001 - retry until deadline
