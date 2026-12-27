@@ -1845,6 +1845,68 @@
       "topic": "gauguin-in-budapest"
     }
   },
+  "tag_labels": {
+    "civic-political": {
+      "en": "Civic & Political",
+      "uk": "Громадське та політичне"
+    },
+    "culture-events": {
+      "en": "Culture & Events",
+      "uk": "Культура та події"
+    },
+    "history-heritage-memory": {
+      "en": "History & Heritage",
+      "uk": "Історія та спадщина"
+    },
+    "leisure": {
+      "en": "Leisure & Outings",
+      "uk": "Дозвілля та прогулянки"
+    },
+    "medicine-science-art": {
+      "en": "Medicine & Science in Art",
+      "uk": "Медицина й наука в мистецтві"
+    },
+    "music-performing-arts": {
+      "en": "Music & Performing Arts",
+      "uk": "Музика та виконавське мистецтво"
+    },
+    "nature-landscapes": {
+      "en": "Nature & Landscapes",
+      "uk": "Природа та пейзажі"
+    },
+    "other-needs-review": {
+      "en": "Other",
+      "uk": "Інше"
+    },
+    "places-architecture-travel": {
+      "en": "Travel & Places",
+      "uk": "Подорожі та місця"
+    },
+    "public-people-portraits": {
+      "en": "People & Portraits",
+      "uk": "Люди та портрети"
+    },
+    "religion-sacral": {
+      "en": "Religion & Sacred Art",
+      "uk": "Релігія та сакральне мистецтво"
+    },
+    "sports": {
+      "en": "Sports",
+      "uk": "Спорт"
+    },
+    "transcarpathian-regional-art": {
+      "en": "Transcarpathian Regional Art",
+      "uk": "Закарпатське мистецтво"
+    },
+    "vintage-postcards-ephemera": {
+      "en": "Vintage Postcards",
+      "uk": "Старовинні листівки"
+    },
+    "visual-art": {
+      "en": "Visual Art",
+      "uk": "Візуальне мистецтво"
+    }
+  },
   "tags": [
     {
       "count": 25,
@@ -18014,7 +18076,7 @@
               "text": "2014.05.02.  - Barcelona, Camp Nou. \nЛігво \"Барселони\". Всередину, на жаль, не заходили, тільки трохи пофоткались перед стадіоном."
             },
             "translations": {
-              "en": "2014.05.02. - Barcelona, Camp Nou. The lair of \"Bar?a\". Unfortunately we did not go inside, we only took a few photos in front of the stadium."
+              "en": "2014.05.02. - Barcelona, Camp Nou. The lair of \"Barça\". Unfortunately we did not go inside, we only took a few photos in front of the stadium."
             }
           },
           "date": "2014-06-09",
@@ -18302,7 +18364,7 @@
               "text": "Stonehenge, prehistoric stone circle monument, cemetery, and archaeological site located on Salisbury Plain, about 13 km north of Salisbury, Wiltshire, England. It was built in six stages between 3000 and 1520 ВС, during the transition from the Neolithic Period to the Bronze Age. As a prehistoric stone circle, it is unique because of its artificially shaped sarsen stones and because of the remote origin of its smaller bluestones from 160–240 km away, in South Wales. The name of the monument probably derives from the Saxon stan-hengen, meaning “stone hanging” or “gallows.”\n\n2017.08.06."
             },
             "translations": {
-              "uk": "?????????? ? ??????????? ??????? ? ??????? ???? ? ???????, ????????? ? ????????????? ??'??? ?? ?????????????? ???????, ????????? ?? 13 ?? ?? ?????? ??? ????????, ???????, ??????. ??? ????????? ? ????? ?????? ??? 3000 ? 1520 ??. ?? ?. ?., ??? ??? ???????? ??? ??????? ?? ????????? ????. ?? ??????????? ???'??? ????, ??? ?????????? ??????? ?????? ?????????? ?????????? ??????? ? ???????? ?????????? ?????? ????????? ??????? ?? ?????????? ??????, ?? 160?240 ?? ??????. ????? ???'????, ????????, ???????? ??? ???????????? stan-hengen ? \"?????????? ??????\" ??? \"????????\".\n\n2017.08.06."
+              "uk": "Стоунхендж — доісторична пам'ятка у вигляді кам'яного кола, цвинтар і археологічна пам'ятка, розташована на Солсберійській рівнині приблизно за 13 км на північ від Солсбері, Вілтшир, Англія. Його зводили у шість етапів між 3000 і 1520 роками до н. е., під час переходу від неоліту до бронзової доби. Як доісторичне кам'яне коло він унікальний завдяки штучно обробленим сарсеновим каменям, а також тому, що його менші блакитні камені походять з далекої відстані — 160–240 км, із Південного Уельсу. Назва пам'ятки, ймовірно, походить від саксонського stan-hengen, що означає «висячий камінь» або «шибениця».\n\n2017.08.06."
             }
           },
           "date": "2017-08-24",
@@ -59507,7 +59569,7 @@
               "text": "Natural and public history is still repeating - in events, situations, views, persons, eyes, feelings..."
             },
             "translations": {
-              "uk": "???????? ?? ????????? ??????? ???? ???????????? ? ? ??????, ?????????, ????????, ?????, ????, ????????..."
+              "uk": "Природна та суспільна історія досі повторюється - у подіях, ситуаціях, поглядах, людях, очах, почуттях..."
             }
           },
           "date": "2018-07-10",
@@ -63589,7 +63651,7 @@
               "text": "Практично всі основні експонати масштабної виставки в Будапешті (Szépművészeti Múzeum - Museum of Fin Arts), присвяченої творчості Поля Гогена та його оточення і послідовників. Музей заявляє за 150 експонатів (з них - 80 творів власне самого Гогена), у т.ч. 32 артоб'єкти з власності самого будапештського музею, а інші - з 40-а світових музеїв та зібрань. Правда, власне картин Гогена на виставці біля 50, а інші 30 - його графічні твори, ескізи, принти, а також малі скульптурні форми і дизайнерські речі,  і виставка не дотягує за масштабами до ряду ювілейних експозицій творів митця у 2024 р., коли святкували 175-річчя з дня народження Гогена (напр., в австралійській Канберрі на виставці \"Gauguin’s World: Tōna Iho, Tōna Ao\" було експоновано понад 130 полотен тільки самого Гогена).\n\nВсе ж, виставка \"Bonjour Monsieur Gauguin. The Circles of Post-Impressionists and Symbolists\" (30 October 2026 - 28 February 2027) - сама масштабна експозиція творів Гогена в Угорщині за всі часи. Тому їй можна пробачити деяку еклектичність і намагання збільшити кількість експонатів за рахунок творів інших митців, які фактично мали до теми виставки досить опосередковане відношення.\n\nПерша підбірка з виставки включає твори самого Гогена."
             },
             "translations": {
-              "en": "Almost all the main exhibits of the large-scale exhibition in Budapest (Sz?pm?v?szeti M?zeum - Museum of Fine Arts) devoted to the work of Paul Gauguin and his circle and followers. The museum claims 150 exhibits (80 of them works by Gauguin himself), including 32 art objects from the Budapest museum's own collection and others from 40 museums and collections worldwide. Actually, there are around 50 of Gauguin's own paintings at the exhibition, and the other 30 are his graphic works, sketches, prints, as well as small sculptures and design objects, and the exhibition does not match the scale of a number of anniversary expositions of the artist's works in 2024, when Gauguin's 175th birthday was celebrated (for example, in Canberra, Australia the exhibition \"Gauguin's World: T?na Iho, T?na Ao\" displayed more than 130 canvases by Gauguin alone).\n\nNevertheless, the exhibition \"Bonjour Monsieur Gauguin. The Circles of Post-Impressionists and Symbolists\" (30 October 2026 - 28 February 2027) is the largest exposition of Gauguin's works ever held in Hungary. So it can be forgiven some eclecticism and the attempt to increase the number of exhibits with works by other artists that were in fact only loosely related to the exhibition's theme.\n\nThe first selection from the exhibition includes works by Gauguin himself."
+              "en": "Almost all the main exhibits of the large-scale exhibition in Budapest (Szépművészeti Múzeum - Museum of Fine Arts) devoted to the work of Paul Gauguin and his circle and followers. The museum claims 150 exhibits (80 of them works by Gauguin himself), including 32 art objects from the Budapest museum's own collection and others from 40 museums and collections worldwide. Actually, there are around 50 of Gauguin's own paintings at the exhibition, and the other 30 are his graphic works, sketches, prints, as well as small sculptures and design objects, and the exhibition does not match the scale of a number of anniversary expositions of the artist's works in 2024, when Gauguin's 175th birthday was celebrated (for example, in Canberra, Australia the exhibition \"Gauguin's World: Tōna Iho, Tōna Ao\" displayed more than 130 canvases by Gauguin alone).\n\nNevertheless, the exhibition \"Bonjour Monsieur Gauguin. The Circles of Post-Impressionists and Symbolists\" (30 October 2026 - 28 February 2027) is the largest exposition of Gauguin's works ever held in Hungary. So it can be forgiven some eclecticism and the attempt to increase the number of exhibits with works by other artists that were in fact only loosely related to the exhibition's theme.\n\nThe first selection from the exhibition includes works by Gauguin himself."
             }
           },
           "date": "2026-12-21",
@@ -90821,14 +90883,14 @@
           "comments": [],
           "content": {
             "commentary": {
-              "en": "A family visit to the Greek Catholic shrine at M?riap?cs on 10 August 2014."
+              "en": "A family visit to the Greek Catholic shrine at Máriapócs on 10 August 2014."
             },
             "source": {
               "language": "en",
               "text": "2014.08.10, with parents."
             },
             "translations": {
-              "uk": "2014.08.10, ????? ?? ????????."
+              "uk": "2014.08.10, з батьками."
             }
           },
           "date": "2014-08-11",
@@ -90996,7 +91058,7 @@
           ],
           "title": "Máriapócs, Hungary",
           "title_translations": {
-            "uk": "M?riap?cs, Hungary"
+            "uk": "Маріаповч, Угорщина"
           }
         },
         {
@@ -108069,7 +108131,7 @@
               "width": 415
             },
             {
-              "alt": "Emmanuel Mane-Katz (1894-1962) - Rabin à l�étude (Урок рабина) (oil on canvas, 100x80 cm, 1925). Collection particulière, Belgique.",
+              "alt": "Emmanuel Mane-Katz (1894-1962) - Rabin à l’étude (Урок рабина) (oil on canvas, 100x80 cm, 1925). Collection particulière, Belgique.",
               "height": 929,
               "sha256": "acca09f6141f819b7f440e04a91d5cbf84e0378b89d7e645d3a6d1289db49d57",
               "url": "collection-media/album-312169f2faa3/047-acca09f6141f.jpg",

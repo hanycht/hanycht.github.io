@@ -26,6 +26,8 @@ const UI_TEXT = {
     "filter.all": "All",
     "search.label": "Search topics and sections",
     "search.placeholder": "Title, description, tag, date, or section text",
+    "search.clear": "Clear",
+    "search.clearLabel": "Clear search",
     "list.back": "Back to topics",
     "list.matchingSection": "Matching section:",
     "toc.title": "Sections",
@@ -56,6 +58,8 @@ const UI_TEXT = {
     "filter.all": "Усі",
     "search.label": "Пошук тем і розділів",
     "search.placeholder": "Назва, опис, тег, дата або текст розділу",
+    "search.clear": "Очистити",
+    "search.clearLabel": "Очистити пошук",
     "list.back": "Назад до тем",
     "list.matchingSection": "Відповідний розділ:",
     "toc.title": "Розділи",
@@ -242,6 +246,26 @@ function visibleTags(entity) {
   return (entity.tags || []).filter((tag) => tag !== "sports");
 }
 
+function humanizeTag(tag) {
+  return String(tag || "")
+    .replace(/[-_]+/g, " ")
+    .replace(/\b\w/g, (letter) => letter.toUpperCase())
+    .trim();
+}
+
+function tagLabel(tag) {
+  const labels =
+    (topicsPayload && topicsPayload.tag_labels) || {};
+  const names = labels[tag] || {};
+  if (names[currentLanguage]) {
+    return names[currentLanguage];
+  }
+  if (names.en) {
+    return names.en;
+  }
+  return humanizeTag(tag);
+}
+
 function dateSpan(topic) {
   const start = topic.date_start || topic.date_end || "";
   const end = topic.date_end || topic.date_start || "";
@@ -396,6 +420,7 @@ function renderTopicListResults() {
       localizedTitle,
       localizedDescription,
       ...(topic.tags || []),
+      ...(topic.tags || []).map((tag) => tagLabel(tag)),
       topic.date_start || "",
       topic.date_end || "",
       dateSpan(topic),
@@ -412,6 +437,7 @@ function renderTopicListResults() {
             textFor(section, currentLanguage),
             commentaryFor(section, currentLanguage),
             ...(section.tags || []),
+            ...(section.tags || []).map((tag) => tagLabel(tag)),
             section.date || "",
             ...(section.comments || []).map((comment) => comment.text || ""),
           ];
@@ -478,7 +504,9 @@ function renderTopicListResults() {
     const tags = visibleTags(topic);
     if (tags.length) {
       const tagList = el("div", "tag-list");
-      tags.forEach((tag) => tagList.appendChild(el("span", "tag-chip", tag)));
+      tags.forEach((tag) =>
+        tagList.appendChild(el("span", "tag-chip", tagLabel(tag)))
+      );
       card.appendChild(tagList);
     }
     list.appendChild(card);
@@ -503,8 +531,9 @@ function renderTagFilter() {
     .map((entry) => entry.id)
     .filter((tag) => tag !== "sports");
   tags.forEach((tag) => {
-    const button = el("button", "tag-button", tag);
+    const button = el("button", "tag-button", tagLabel(tag));
     button.type = "button";
+    button.dataset.tag = tag;
     if (listState.tag === tag) {
       button.classList.add("active");
     }
@@ -530,19 +559,38 @@ function renderListView(tagParam, searchParam, focusSearch = true) {
   const searchRow = el("div", "search-row");
   const label = el("label", "search-label", t("search.label"));
   label.htmlFor = "topic-search";
+  const controls = el("div", "search-controls");
   const input = el("input", "search-input");
   input.id = "topic-search";
   input.type = "search";
   input.placeholder = t("search.placeholder");
   input.value = listState.search;
   input.autocomplete = "off";
+  const clearButton = el("button", "search-clear", t("search.clear"));
+  clearButton.type = "button";
+  clearButton.setAttribute("aria-label", t("search.clearLabel"));
+  const updateClearVisibility = () => {
+    clearButton.hidden = !input.value;
+  };
   input.addEventListener("input", () => {
     listState.search = input.value;
+    updateClearVisibility();
     syncListUrl();
     renderTopicListResults();
   });
+  clearButton.addEventListener("click", () => {
+    input.value = "";
+    listState.search = "";
+    updateClearVisibility();
+    syncListUrl();
+    renderTopicListResults();
+    input.focus();
+  });
+  updateClearVisibility();
+  controls.appendChild(input);
+  controls.appendChild(clearButton);
   searchRow.appendChild(label);
-  searchRow.appendChild(input);
+  searchRow.appendChild(controls);
   content.appendChild(searchRow);
   content.appendChild(renderTagFilter());
   const results = el("div");
@@ -686,7 +734,9 @@ function renderDetail(topic, tagParam, targetSection) {
   const tags = visibleTags(topic);
   if (tags.length) {
     const tagList = el("div", "tag-list");
-    tags.forEach((tag) => tagList.appendChild(el("span", "tag-chip", tag)));
+    tags.forEach((tag) =>
+      tagList.appendChild(el("span", "tag-chip", tagLabel(tag)))
+    );
     wrapper.appendChild(tagList);
   }
 
@@ -729,6 +779,7 @@ function renderDetail(topic, tagParam, targetSection) {
   const layout = el("div", "topic-layout");
   const toc = el("nav", "section-toc");
   toc.setAttribute("aria-label", t("toc.label"));
+  toc.tabIndex = 0;
   toc.appendChild(el("h2", null, t("toc.title")));
   const tocList = el("ol");
   (topic.sections || []).forEach((section) => {
@@ -755,7 +806,7 @@ function renderDetail(topic, tagParam, targetSection) {
     if (sectionTags.length) {
       const sectionTagList = el("div", "tag-list");
       sectionTags.forEach((tag) =>
-        sectionTagList.appendChild(el("span", "tag-chip", tag))
+        sectionTagList.appendChild(el("span", "tag-chip", tagLabel(tag)))
       );
       sectionEl.appendChild(sectionTagList);
     }

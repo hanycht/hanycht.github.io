@@ -113,7 +113,15 @@
         letter-spacing: 0.05em;
       }
 
+      .search-controls {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
       .search-input {
+        flex: 1 1 auto;
+        min-width: 0;
         width: 100%;
         padding: 12px 16px;
         border: 1px solid rgba(29, 28, 25, 0.18);
@@ -124,7 +132,20 @@
         font-size: 1rem;
       }
 
+      .search-clear {
+        flex: 0 0 auto;
+        border: 1px solid rgba(29, 28, 25, 0.12);
+        background: rgba(255, 255, 255, 0.8);
+        color: var(--ink);
+        border-radius: 999px;
+        padding: 10px 14px;
+        font: inherit;
+        font-size: 0.9rem;
+        cursor: pointer;
+      }
+
       .search-input:focus-visible,
+      .search-clear:focus-visible,
       .tag-button:focus-visible,
       .lang-button:focus-visible,
       .media-open:focus-visible,
@@ -302,10 +323,18 @@
       .section-toc {
         position: sticky;
         top: 18px;
+        max-height: calc(100vh - 36px);
+        overflow-y: auto;
+        overscroll-behavior: contain;
         padding: 16px 18px;
         border-radius: 18px;
         background: var(--surface);
         box-shadow: 0 10px 26px rgba(29, 28, 25, 0.07);
+      }
+
+      .section-toc:focus-visible {
+        outline: 3px solid rgba(197, 90, 43, 0.55);
+        outline-offset: 2px;
       }
 
       .section-toc h2 {
@@ -571,6 +600,8 @@
 
         .section-toc {
           position: static;
+          max-height: 40vh;
+          overflow-y: auto;
         }
 
         .section-toc ol {
