@@ -2,13 +2,16 @@
   "topics": {
     "topics": {
       "adalbert-erdelyi": {
-        "fingerprint": "3e078556247a3f3d63e5a7addd7c38275484cccef03639a1349a54cddd00c476"
+        "fingerprint": "f9fd8912e79721c4843a656d25e5683b03bfaba28b67179e534636bedebd5246"
       },
       "adalbert-marton": {
-        "fingerprint": "3259bf14ff5a9a680518892d830adb382ed9308b8ed6e0fb893e50bbf5638567"
+        "fingerprint": "937dfc41ca1e7d50be49aa3b568c6db506a002a358e712428dd96448a00ee174"
       },
       "anton-kovach": {
         "fingerprint": "9fbd3e93cba2878e8aceb1df0915acb8f4936bcd0bad399d6c1538645f9546c1"
+      },
+      "art-against-war": {
+        "fingerprint": "65e0001fcad0f24ce3069d93732afc7d6361d6fd85be5e6dfb2ca4c92bec1992"
       },
       "bory-var": {
         "fingerprint": "28a7ec5198aa4c3f705067c2a8f398e6ec9a87433b96bbc24a8a74fef7742ffb"
@@ -17,7 +20,7 @@
         "fingerprint": "0e522b86f59bad2d57fabc1025459fb79510e4dbb074f894ec39a0cb5c722246"
       },
       "castles-and-travel": {
-        "fingerprint": "509513b56fa5004812b25bfd5ba311d4fc6d42ca40eb7cb38c0c6da32e0cca2c"
+        "fingerprint": "2c5cd489610ba7b0c96e247cd09309f559a61f26eb1051ec081a2124733432f8"
       },
       "coffee-in-art": {
         "fingerprint": "b3b77147d45afa186124a16a17e39efcde3aa6e53e021fbabda698250e0608e3"
@@ -29,16 +32,16 @@
         "fingerprint": "166f7ef465cc44bb19738320483d319b0b842d774805fcbc54da04b987dbc1a9"
       },
       "easter-in-art": {
-        "fingerprint": "b5427e52cc23342646e47b58d840e66b2dbd089c2c22588ac6bcddd6e7104f16"
+        "fingerprint": "71329ff0818f982adb5fef572c77c3b46f67de58377057613d4b9d3036f4fd69"
       },
       "european-masters-and-museum-art": {
-        "fingerprint": "f4a042f9b768250458ba1492892ba270d684182294bda9ef4756b26b9d0a2548"
+        "fingerprint": "ca1915e2f7e87e5037e6bfca36af33fd0814d3409d239501cade6109ab68b33a"
       },
       "exhibitions-and-cultural-events": {
-        "fingerprint": "da86c73811f5e077471236c0279a9cd977ade7b8bd91cc3922cc49098022976d"
+        "fingerprint": "f7afefcadbf9ac2c9b767cf44563e403cceb2271e2cde0eecc3b2cf7742769b1"
       },
       "family-and-personal": {
-        "fingerprint": "94dddc6bfc5dfeaab594b4d9e5dd30508677591f055fb58bfcfcaa9bcaaf4660"
+        "fingerprint": "c17c7c13941c53182840792d7fed4dd7bcdcce1fef806fe83d0e5d8cb375cfdc"
       },
       "ferenc-seman": {
         "fingerprint": "9a55f7be26dad9aeefc93059c9f2d7fa740036a12baf36c2ad40f91de50e71b5"
@@ -47,16 +50,16 @@
         "fingerprint": "6d84501ef3590a0b42b0bfd2581823cfa0da937ffa024cda13922546f310fcdc"
       },
       "gustav-klimt-and-egon-schiele": {
-        "fingerprint": "3ab7c541749d1e2219497fa25045a41f9aed8a55b101ee7315914bf1b14f5fcf"
+        "fingerprint": "1cc6ef8eec03045195d64388b4faab269fd0dc3708c6b275dcaa230c359d5879"
       },
       "jozef-boksay": {
         "fingerprint": "61d0eb52ce47874f5b845516a543e2e00478ac851bd961b3eb111fca30fed8d1"
       },
       "love-and-affection-in-art": {
-        "fingerprint": "6fcb540c0eacb21c0f55b6852566f4d00982f9ffbec27064f767ce9963bbf5d4"
+        "fingerprint": "13f99ba0cc6e178512f05e7a20617cf306318cabd3820cf8c017f041ce22be3c"
       },
       "medicine-and-science-in-art": {
-        "fingerprint": "7a17d1a88899fd807b654e00f6a8044d2a4cef7960a16ebd4a37444c4af67c86"
+        "fingerprint": "253b34722f8312e1254233f86737728d86dd4026b454e2ff90fd5294309003be"
       },
       "mosaics-of-ravenna": {
         "fingerprint": "9854545c869ba994ceb53d9b48c979d0121f7ba996c9599a362ae44dba46a388"
@@ -65,7 +68,7 @@
         "fingerprint": "fbc989c79faf37f9cb0ec790c23d8cb133696aec1f02acf4bc8ac606138df31c"
       },
       "music-performance-and-musicians": {
-        "fingerprint": "dcc893cc26d71e0cab624e5c329720de15fb47a048a80f1419f99222b47a38c6"
+        "fingerprint": "1aad2853308691bab5296838307a6ea8284fe24920c46e5ecbfbb52f8d687672"
       },
       "postcards-and-ephemera": {
         "fingerprint": "d0c943514aedb6ad020b91753e60989c9be7caf3713cade7ff7c0f587ad941fc"
@@ -83,22 +86,22 @@
         "fingerprint": "fa11c822481d6c85c51e825fe9409946078ca6cde0106b2faec678779e910d79"
       },
       "transcarpathian-art-in-slovak-galleries": {
-        "fingerprint": "1769f23c33d1856a8f28fe32fe6fd0c7502cf8e1f4cebd65f1370cd99c73febd"
+        "fingerprint": "c908608d1d2a451a30aba6533bb980920b4d38f823c1f2ff8309a65e4049d702"
       },
       "transcarpathian-art-in-ukrainian-museums": {
         "fingerprint": "1e0130a3684ab4b75a497b848365b44d8a05ccc489dfe7fe71bd0b54ebfd567e"
       },
       "transcarpathian-artist-monographs": {
-        "fingerprint": "3f291a74a7baf689d7d22084927a86bd10c3f3c44dc77077ab45cada3212819a"
+        "fingerprint": "2cf34759e4ef173294e392c4efdcb39614e2c7cc28f527a7d97d865d97ee83e0"
       },
       "transcarpathian-writers-and-literary-figures": {
-        "fingerprint": "e95306b6237ecb4a855d2c9190cf5ee2871391e883db95c9e25d547726150794"
+        "fingerprint": "d22b48b893f407a486abbc9b81cb4dcd2fa0d9b837e0847e03c9535a207fe045"
       },
       "ukrainian-modernism-in-europe": {
         "fingerprint": "0d767ecd28bb15017d2b088e0e905933f9fd67c90203d6378fe16afb0673428f"
       },
       "uzhhorod-and-transcarpathia-in-art": {
-        "fingerprint": "6e800c4ee9c50babbd62216ff8684eb537cabfe35c63bf63daa58b24576dc5a7"
+        "fingerprint": "b9bc8a64c047fd53c9c21c319d2b97bc6e41cfcc181fb0f1353b93918373394f"
       },
       "viktor-sirko": {
         "fingerprint": "cd8ad7e9d1866874d576bbab29b4d27ee74a90b25872ac440ed9c17f52e2472a"
