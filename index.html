@@ -89,43 +89,6 @@
         white-space: pre-wrap;
       }
 
-      .latest {
-        display: grid;
-        gap: 16px;
-        padding: 20px 22px;
-        border-radius: 24px;
-        background: rgba(255, 255, 255, 0.85);
-        box-shadow: 0 12px 30px rgba(29, 28, 25, 0.08);
-      }
-
-      .latest h2 {
-        margin: 0;
-      }
-
-      .latest-meta {
-        color: var(--muted);
-        font-size: 0.95rem;
-      }
-
-      .latest-collage {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 10px;
-      }
-
-      .latest-collage img {
-        width: 100%;
-        height: 140px;
-        object-fit: cover;
-        border-radius: 16px;
-      }
-
-      .latest-link {
-        color: var(--accent);
-        text-decoration: none;
-        font-weight: 600;
-      }
-
       .hero h1 {
         font-size: clamp(2.4rem, 3vw, 3.2rem);
         margin: 0;
@@ -184,14 +147,6 @@
           margin: 0 auto;
         }
 
-        .latest-collage {
-          grid-template-columns: repeat(2, minmax(0, 1fr));
-        }
-
-        .latest-collage img {
-          height: 120px;
-        }
-
         .developer-credit {
           right: 12px;
           bottom: 12px;
@@ -205,16 +160,15 @@
       <a href="index.html">Taras Photos</a>
       <nav>
         <a href="index.html">Home</a>
-        <a href="posts.html">Posts</a>
         <a href="topics.html">Topics</a>
       </nav>
     </header>
     <main>
       <section class="hero">
-        <h1>Stories from the road, one album at a time.</h1>
+        <h1>Stories from the road, one topic at a time.</h1>
         <p>
           This is a calm corner of the web for sharing travel memories and
-          favorite moments. Browse the latest albums and follow along.
+          favorite moments. Browse curated topics and follow along.
         </p>
         <div class="profile">
           <img src="profile.jpg" alt="Profile portrait" />
@@ -222,10 +176,7 @@
             Loading intro text...
           </p>
         </div>
-        <div id="latest" class="latest">
-          <p class="latest-meta">Loading latest album...</p>
-        </div>
-        <a class="cta" href="posts.html">View Albums</a>
+        <a class="cta" href="topics.html">Browse Topics</a>
       </section>
     </main>
     <a
@@ -237,7 +188,6 @@
     </a>
     <script>
       const introEl = document.getElementById("intro-text");
-      const latestEl = document.getElementById("latest");
       fetch("intro.txt", { cache: "no-store" })
         .then((response) => {
           if (!response.ok) {
@@ -250,52 +200,6 @@
         })
         .catch(() => {
           introEl.textContent = "Add your intro text in hanycht.github.io/intro.txt.";
-        });
-
-      fetch("data.json", { cache: "no-store" })
-        .then((response) => {
-          if (!response.ok) {
-            throw new Error("Failed to load data");
-          }
-          return response.json();
-        })
-        .then((albums) => {
-          if (!Array.isArray(albums) || albums.length === 0) {
-            latestEl.innerHTML =
-              "<p class=\"latest-meta\">No albums yet.</p>";
-            return;
-          }
-          const sorted = [...albums].sort((a, b) => {
-            const left = a.updated_at || "";
-            const right = b.updated_at || "";
-            return right.localeCompare(left);
-          });
-          const album = sorted[0];
-          const title = album.title || "Latest album";
-          const breadcrumb = Array.isArray(album.breadcrumb)
-            ? album.breadcrumb.join(" / ")
-            : "";
-          const description = (album.description_html || "").slice(0, 160);
-          const images = Array.isArray(album.images)
-            ? album.images.slice(0, 3)
-            : [];
-          const collage = images
-            .map((image) => `<img src="${image.url}" alt="" loading="lazy" />`)
-            .join("");
-          latestEl.innerHTML = `
-            <h2>Latest album</h2>
-            <div class="latest-meta">${breadcrumb}</div>
-            <div class="latest-meta">${album.date || ""}</div>
-            <p>${description || "No description yet."}</p>
-            <div class="latest-collage">${collage}</div>
-            <a class="latest-link" href="posts.html?album=${encodeURIComponent(
-              album.id
-            )}">Open album</a>
-          `;
-        })
-        .catch(() => {
-          latestEl.innerHTML =
-            "<p class=\"latest-meta\">Unable to load latest album.</p>";
         });
     </script>
   </body>

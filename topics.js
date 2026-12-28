@@ -17,7 +17,6 @@ let lightboxTrigger = null;
 const UI_TEXT = {
   en: {
     "nav.home": "Home",
-    "nav.posts": "Posts",
     "nav.topics": "Topics",
     "status.loading": "Loading topics...",
     "status.unable": "Unable to load topics right now. Please refresh or try again later.",
@@ -49,7 +48,6 @@ const UI_TEXT = {
   },
   uk: {
     "nav.home": "Головна",
-    "nav.posts": "Пости",
     "nav.topics": "Теми",
     "status.loading": "Завантаження тем...",
     "status.unable": "Не вдалося завантажити теми. Оновіть сторінку або спробуйте пізніше.",
